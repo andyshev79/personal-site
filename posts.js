@@ -1,8 +1,21 @@
-// Автоматично оновлено: 2026-11-28 16:30 UTC
+// Автоматично оновлено: 2026-11-29 16:38 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "https://youtu.be/DbJ56AWMZWQ 00:00 Про що цей огляд 00:45 Результати листопада 2026, рекорди міся...",
+      "excerpt": "",
+      "date": "29 листопада 2026",
+      "dateTS": 1795940270.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1228",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +27,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1222",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1289,19 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1090",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ШІ ЦЕ КРУТО, АЛЕ ПОКИ НЕ ДОЦІЛЬНО ДЛЯ ШІ КОМПАНІЙ  Витрати зростають набагато швидше, ніж приріст...",
-      "excerpt": "",
-      "date": "9 листопада 2026",
-      "dateTS": 1794240580.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1089",
-      "external": true,
-      "featured": true
     }
   ],
   "news": [
@@ -1322,14 +1322,14 @@ const CONTENT = {
       "source": "news",
       "tag": "news",
       "tagLabel": "112.ua",
-      "title": "Власники криптовалют без підтверджень ризикують великими податками при продажу - 112.ua",
+      "title": "Власники криптовалют без документів можуть зіткнутися з великими податковими зобов’язаннями при продажу - 112.ua",
       "excerpt": "Згадка у виданні 112.ua",
       "date": "25 листопада 2026",
       "dateTS": 1795630371.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkh1ZmpISmtmUkQycWVNWnBLaXhzOUxUVjFfR0JJNHFpR2xYZjZCYU42YW1ETGNTd0lDYXhSUDgxUFVvSTZ0YllQYUhxLVdwT2pOcldmeTZzOGhLa2ZSeUtDdWo5VmFGaDN3Y3ROSFhhSEdSSmlnY0s3VlVFUmVpdnpCSGs3d0NyVjRjZ0NYejhkb0hNTUZJRl9HMVJReXljWVpyRXNkOTFNaTg5SmxNV1hDX0t2anh0aEhoVHd6Um8?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -1341,6 +1341,19 @@ const CONTENT = {
       "dateTS": 1795436818.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YeXEtMXU0dmx1Y3NhNURPQXB1VlBpOTZWVFp4WE1tV0F1ZTZBNjBLZGtnc2EweTU3QjlFaWpibkFaMXRBYzktVE9jalU2cGVaQ09rQlhVTGhzRWhSajd0b3VoZFU4SVFJZU1LckZRQXktU0thYzdF?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "MY.UA",
+      "title": "Не поспішайте купувати валюту: експерти пояснили, як зберегти заощадження - MY.UA",
+      "excerpt": "Згадка у виданні MY.UA",
+      "date": "23 листопада 2026",
+      "dateTS": 1795424238.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlRyN0RkOExoWTJZSkdUUWx0YU14MFZsQVM5ZnhOOEZWTkFPWUtXelBCU2hJVVNMbVVScWVHN1htRHViTWF4S0xUejdVa3BpSGs2Zk9HREVaYk9wclVPMmpnOW9yRkFrVDhTOFRBQUg5MVV3ekdnUXluNzBrYm9Cc3RtWDlhUUlBVEIxcWFLMmFNVkhkYVdNNDgzV2FwM1pIZ0FzMlBNRTRtSjEwMzV1cURPNVXSAecBQVVfeXFMTkEtY1FQcXZnVXUweGFDVFRVN2dfWnVfTUJ3WFdHZlo2YWpKcEFZNXppVGYwWEJncUlhaExyMG11TU1IZlFHM3VZYjBTWXRQUjRFXzE5c1ZYMGp2Uy1zZngwazVSckhoelNfR2RLRDlnQlJtTkhUYTBJd2YyS3EwS3JvWHEtakp3eEdqQ0NMRzhQbkYxczlnNGlzUjREZmV3T01zbXlfQjBRX0plWUlUN0pJUlFDSkdubWJkeW84LUFhd1lySVUxbjFtZHdybXllaHBsZ0RqLTZJLXNlME13aU4yR3U0Vllz?oc=5",
       "external": true,
       "featured": false
     },
@@ -2591,22 +2604,22 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0doR2k0Y1dxMUpaTHpXbXVySzcwTkpwRVdjTXJvWmdlbDhOUjg0N1NQMFg5NVlWeE9qcW91UFgwNFhGaDh4dkVxWlpoY0NXamg3a1NEU0dxTVNsUnY4ZGhhZTFpdDc5cDF2Z3pkQTFKcG0zRmpWTms3VGRlc2ZXV2xkaVgzS1Z3YmZFdXZRSkVsMGd6eU1jV1JqYm1xeHY1c0pmTGxVMXBXQlo4ZV9B0gGvAUFVX3lxTE5LR2hHaTRjV3ExSlpMeldtdXJLNzBOSnBFV2NNcm9aZ2VsOE5SODQ3U1AwWDk1WVZ4T2pxb3VQWDA0WEZoOHh2RXFaWmhjQ1dqaDdrU0RTR3FNU2xSdjhkaGFlMWl0NzlwMXZnemRBMUpwbTNGalZOazdUZGVzZldXbGRpWDNLVndiZkV1dlFKRWwwZ3p5TWNXUmpibXF4djVzSmZMbFUxcFdCWjhlX0E?oc=5",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "my.ua",
-      "title": "Долар може зрости до 46 гривень: економісти пояснили, що буде з курсом у серпні - my.ua",
-      "excerpt": "Згадка у виданні my.ua",
-      "date": "1 серпня 2026",
-      "dateTS": 1785567971.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRmdiUHdtalcxdUVUOGkwLUVNV1V2RWVuZV90Ukh5U25qYUFvM3RvNW94Sl80SEtKamdvdmRvRW81RHlnU0UwN2tVRXprR1JKemt6YnUzUGNheVZWT3lxMnFqWjVDb2djelBxM01HbGt6UXRyTWJSMDdLbzhDOHpnM0lOQzVqYWlzWWRkRHFWa0R5eFBFRllQVWJkZnF1clZWR1FuUWVVWC1WQ0lqUm5rQV9QdmRGa05jV3FzalRWbUFmTl82SXpJYXB5aG9vUXVjV1o4emVKLXQxaHRzVnJQc1Q0NENoZHJSWHROUEZJMmlfbDg3NkHSAfcBQVVfeXFMT01rSjFyQkdKUkhCaUJGNDU4TW82aGo2VS1KMEtCMmNZTEE2cnlWWjFZU191UFNYSF9UaHcybDE2Tjlkd0hmODh5RzVTRU5LLVM4TmlfaWdCTHBlUGhEcFdoTUgyX2hncnJ5R25VcnBRaWhYZTVlVThzM0RBTzhEYmNpZFotbWpOcnFIT2tYcERURk5wOHdmRng2RFhuRDE2MjdfVm1vMU1PdFNINFlQeDZuZlNjNDk5SDhZWUxnSlpuZS1vV1ItSnZYWW9MS2F5M0RobzExSkNxc291UWN3UDVCMEoxYnUtUmFHU2dTeUtrdGhEQkhTNA?oc=5",
-      "external": true,
-      "featured": false
     }
   ],
   "youtube": [
+    {
+      "source": "youtube",
+      "tag": "youtube",
+      "tagLabel": "YouTube",
+      "title": "ЛИСТОПАД 2026 – ГРИВНЯ В ДЕСЯТЦІ ЛІДЕРІВ УКРІПЛЕННЯ У СВІТІ. РЕКОРД ІНТЕРВЕНЦІЙ",
+      "excerpt": "ГРИВНЯ — СЬОМА У СВІТІ ЗА УКРІПЛЕННЯМ ДО ДОЛАРА. І ЦЕ ПОГАНА НОВИНА.\nЯК КРАЇНА З РЕКОРДНИМ ДЕФІЦИТОМ ВАЛЮТИ ОПИНИЛАСЬ У ТОПІ СВІТОВОГО РЕЙТИНГУ?\nЧОМУ ЗА ЦЕ ДОВЕЛОСЬ ЗАПЛАТИТИ 6,75 МЛРД ДОЛАРІВ ЗА ОДИН",
+      "date": "29 листопада 2026",
+      "dateTS": 1795940099.0,
+      "readTime": "відео",
+      "url": "https://www.youtube.com/watch?v=DbJ56AWMZWQ",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "youtube",
       "tag": "youtube",
@@ -2618,7 +2631,7 @@ const CONTENT = {
       "readTime": "відео",
       "url": "https://www.youtube.com/shorts/aAYYyqIO_KY",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "youtube",
