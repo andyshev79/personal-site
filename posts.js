@@ -1,8 +1,112 @@
-// Автоматично оновлено: 2026-11-29 16:38 UTC
+// Автоматично оновлено: 2026-11-30 20:40 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "💵Сальдо зовнішньої торгівлі України товарами та послугами - абсолютний антирекорд - дефіцит у жов...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796061454.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1243",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Платіжний баланс України зведений у жовтні з профіцитом 2,5 млрд дол.  За 10 місяців 2026 накопич...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796061084.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1242",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Приватні перекази у жовтні 2026 незмінні відносно вересня на рівні 595 млн дол.   За 10м2026 прив...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796059422.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1241",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ШІ ПОРТФЕЛЬ АКЦІЙ (результат листопада, портфель на грудень 2026).  Продовжую публічно публікуват...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796058427.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1240",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Падіння прибутків українського бізнесу 3 квартали поспіль В діаграмах з динамікою, червоним визна...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796052988.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1237",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ФІНРЕЗУЛЬТАТ БІЗНЕСУ В 3 КВАРТАЛІ: ТЕРОР ПРОТИ БІЗНЕСУ ТА ЛОГІСТИКИ ВЖЕ В ЦИФРАХ  За 9 місяців пр...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796052354.0,
+      "readTime": "3 хв",
+      "url": "https://t.me/shevchyshyn_trends/1236",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Жахлива статистика, яка відображає наслідки ударів по бізнесу.    За підсумками січня–вересня 202...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796048455.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1235",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Середня заробітна плата у жовтні 2026  33'502 грн (+24,5% р/р, +1,1% м/м).   В доларовому еквівал...",
+      "excerpt": "",
+      "date": "30 листопада 2026",
+      "dateTS": 1796046898.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1233",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -1198,113 +1302,22 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1099",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Аналітики дуже люблять прогнозувати курс турецької ліри до долару. Але є проблема, пересічні турк...",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794326193.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1097",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Європейські країни лідери по річній інфляції у жовтні 2026: 🥇 Туреччина +29,8%р/р  🥈 Україна +11%...",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794325892.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1096",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ІНФЛЯЦІЯ ЖОВТЕНЬ 2026: +1,8% ПРОХОДИМИ МІСЯЧНІ ПІКОВІ РІВНІ  Жовтень дав +1,8% м/м і річну 11,0% ...",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794314191.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1095",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Інфляція +1,8%м/м  За рік ціни приросли на 11%р/р. З початку 2026 року +10,3%.",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794312467.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1094",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "🛠 Гірничорудна компанія Ferrexpo призупинить роботу в Україні через перебої з електроенергією.  У...",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794309576.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1093",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "🛢Вчора нафта Брент впала 5,7%, сьогодні падає на 2,4%.  Ринок закладає реалізацію дипломатичних з...",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794302501.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1092",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Попит на готівкову валюту залишається на рекордних історичних рівнях. У п'ятницю чиста купівля ся...",
-      "excerpt": "",
-      "date": "10 листопада 2026",
-      "dateTS": 1794301959.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1091",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Якщо порядок не вдається забезпечити згодою, або нав'язати силою, він буде викований катастрофою,...",
-      "excerpt": "",
-      "date": "9 листопада 2026",
-      "dateTS": 1794253958.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1090",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Ukr.net",
+      "title": "Українці скуповують золото, але продають срібло: аналітик про розворот на ринку металів - Ukr.net",
+      "excerpt": "Згадка у виданні Ukr.net",
+      "date": "30 листопада 2026",
+      "dateTS": 1796057104.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zcm1qMXJtOFpJS0d3WFlaSkxXUlpKWEtubDZOZXpFVDE2X3A2dzAxdkhRVjhGWjBxUFNTcm5LajdweEtPaE1hdWF3a0JLUXR6RkVBbHJZSV9sNG5VVm1yajlta1NoSGF1?oc=5",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1329,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGw5X291V18wVEZ1djJDekV2Z1JibFRpM1I1SXo2VjkwUHNwYWdkZ3dQM1ZJQm1jbm5ydldUX0hVbEdvUnQ4dnQ1Q2x1R1dJMXZVTjNLSmlFellqdGRINC1qdXpZQ3pzN2gtWUJtRVNjMTdiMmJrNUx2bkpiTTAycEZjME1OOVlrMXNLQ0RxOXVVYkpFTFNVM3dyNnBJUnhrLWJ2TURtanVidWdNUVJ2RnFFcHgwMFp2c2RXWC1fZVAybmJCd1Nv0gHMAUFVX3lxTE9SMGJ3TElZeVhpSGtJTkhKdG9OMThWczFJWkRxcUZ6ZjRDSkdSVWNVZDJxaUd4cW0xV0dNLVl5MTU2dFZjaGhyM1RHQzZhdnBEdVN5OW9wNGNJUWtXVmpBdXYxWTY4UF8tYzVialVNVExzOWUwN1VnM203N3MwdjBSZ28wbHFxY1FpTjRPVXoxZ0NHbU1WV0x0ZV9Dc2txTE1mREd2djg2Tm1BYjFJcXdITl9MblhPQ3RBd0NOU1BNU1NIdng3LVpiaTNabw?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -2589,19 +2602,6 @@ const CONTENT = {
       "dateTS": 1785654000.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUZYNVVGaHdWNUtQN0VRRWRlblNUU1ZXTEVsbVhXcEdKcUVqUXZrTUxnXzZQZnlvbDZrTlZ5VTE2dHhBQWE0bnQ4TXlnY0hPUEtrQWtqUXEtWnBxbTNpUVNNZTBMdVRjNGdOSnVwYW1VaHhvTEJJNUlFWE9tWU9PRG5KNUlnWUZ6cUtTSzZLdmh0NVY1Y0NVcktOSVVwUHhDeVpYcDJKb3BkWDRwTFM2djIxWTFNdFhmYlZNRVJrVTRwYVhzZjBhbXZnVznSAdIBQVVfeXFMTUhMR01GTzMxSFVtRnU1elB0V3JWaV9qOGRzWlRDVE5vampFVVRXcWx3NFBza0F3MzlXSHg0X09pdkNKd21QQ3R5OEI2ZHlBQmZKRnFYOTZQenJOelczUnRzUDdFeXN3TWVhOHFXVGZaM053VldEYzVVQ1psbzdUUmpMck84TkF2TElCRTdjaVhBWHphd3RwOEZra0ZVSTcyb1FWdzVFN1lHc1JISGhsN013bW1iVnVud3YtbUc3QlpHVlpPc18xTDdiTzB6V1NvRDFB?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Водіїв попередили про новий стрибок цін на пальне: названо терміни - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "1 серпня 2026",
-      "dateTS": 1785609763.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0doR2k0Y1dxMUpaTHpXbXVySzcwTkpwRVdjTXJvWmdlbDhOUjg0N1NQMFg5NVlWeE9qcW91UFgwNFhGaDh4dkVxWlpoY0NXamg3a1NEU0dxTVNsUnY4ZGhhZTFpdDc5cDF2Z3pkQTFKcG0zRmpWTms3VGRlc2ZXV2xkaVgzS1Z3YmZFdXZRSkVsMGd6eU1jV1JqYm1xeHY1c0pmTGxVMXBXQlo4ZV9B0gGvAUFVX3lxTE5LR2hHaTRjV3ExSlpMeldtdXJLNzBOSnBFV2NNcm9aZ2VsOE5SODQ3U1AwWDk1WVZ4T2pxb3VQWDA0WEZoOHh2RXFaWmhjQ1dqaDdrU0RTR3FNU2xSdjhkaGFlMWl0NzlwMXZnemRBMUpwbTNGalZOazdUZGVzZldXbGRpWDNLVndiZkV1dlFKRWwwZ3p5TWNXUmpibXF4djVzSmZMbFUxcFdCWjhlX0E?oc=5",
       "external": true,
       "featured": false
     }
