@@ -1,8 +1,73 @@
-// Автоматично оновлено: 2026-11-30 20:40 UTC
+// Автоматично оновлено: 2026-12-02 05:14 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Гривня у листопаді на №9 по рівню укріплення до долару серед всіх світових валют (коли робив міся...",
+      "excerpt": "",
+      "date": "1 грудня 2026",
+      "dateTS": 1796148239.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1248",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "В листопаді 2026 українські банки розміщали на депсертифікатах овернайт найбільші об'єми коштів -...",
+      "excerpt": "",
+      "date": "1 грудня 2026",
+      "dateTS": 1796145003.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1247",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Президент Володимир Зеленський оголосив про запровадження безкоштовного проїзду в комунальному тр...",
+      "excerpt": "",
+      "date": "1 грудня 2026",
+      "dateTS": 1796140235.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1246",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD обновило в черговий раз мінімум й дивиться на позначку 1,07.  Головний драйвер рішення Цен...",
+      "excerpt": "",
+      "date": "1 грудня 2026",
+      "dateTS": 1796138054.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1245",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Українці дедалі гірше оцінюють стан економіки країни; майже три чверті вважають свої доходи недос...",
+      "excerpt": "",
+      "date": "1 грудня 2026",
+      "dateTS": 1796134370.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1244",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +79,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1243",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1237,74 +1302,35 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1106",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "рф цільово вибиває олійну переробку 🤬  12.11.26 Кернел зупинив свої олійно-екстракційні заводи че...",
-      "excerpt": "",
-      "date": "13 листопада 2026",
-      "dateTS": 1794558777.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1105",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Й про гарне: ціни бензина й дизеля падають - від пікових значень 0,3грн по дизелю, до 1,8 грн по ...",
-      "excerpt": "",
-      "date": "11 листопада 2026",
-      "dateTS": 1794411415.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1104",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "EURUSD оновив мінімум з березня 2025 року - нижче за 1,1105, який виступав сильним рівнем підтрим...",
-      "excerpt": "",
-      "date": "11 листопада 2026",
-      "dateTS": 1794407796.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1102",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Оперативні дані митниці за 10м2026: - Імпорт 84,2 млрд дол (+24,2% пер/пер) - Експорт 32,4 млрд д...",
-      "excerpt": "",
-      "date": "11 листопада 2026",
-      "dateTS": 1794406442.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1100",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Відкриття міжбанку  45.35 - 45.38  PS. Ви ж пом'ятаєте що сьогодні вихідний в Штатах?",
-      "excerpt": "",
-      "date": "11 листопада 2026",
-      "dateTS": 1794387919.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1099",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Курс валют в Україні готує сюрпризи: економіст зробив несподіваний прогноз про долар та гривню - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "1 грудня 2026",
+      "dateTS": 1796130635.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHRHeEZ5UERXRmg0cVBNSlotcW41R2VYSVRMT1FabjVYbG1JYWRyOFlMZks2ZERlUUgtbV9JS2hlU3daR0NFYnlYdXUzRkIzX0ZhOTRLWE9maEtpbnc5cDV1OFZvem1YcE55SWtLYW9KUjlRX0dXZTU2bFFhM0RWb0FTSnAwT1YwaHlUNGw5SHVtOFhHNTRvRVdLaVVWaFBkQUp2ZmFKSFBpLUlIV19SMFotTURZbDJWeDAwTkt1ZmlrRG9Bb2RPYnpIVFZLV2JXUXfSAdcBQVVfeXFMTndaX2tJSzdaT2ZYNVVsakNvbnA3dTgxc1BMV1k0ck81bGRacmhoSHdqenRBUjhwZHA0Z0xITHJya214SW5LNmZhTHNwdkdvbmZ6Zk9zaUc3MTN3Z2ZOR2pRSEU1VmdfQU9JV0NvSktNVFlVOWd5bVZiWVBRY1BiWG5jOWF4WEVRa096S3dFWEgzci01Y1NqY2pIcEVDOTRoOXl3dXEtX0d4SklWNDZzM2lKMW9VZzF1dTJHT1hTWDhHU3lqamQ4WXI4aGhZTko1bWVuRHFkanM?oc=5",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Ukr.net",
+      "title": "Українці скуповують золото, але продають срібло: аналітик про розворот на ринку металів - Ukr.net",
+      "excerpt": "Згадка у виданні Ukr.net",
+      "date": "30 листопада 2026",
+      "dateTS": 1796057104.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxadzFSVGZpcTFzOWV5WlMwaC1jbjUxX0ZGTmxtVngwcEc2SE56WUgwZ3I0SklWbEtIc2NSSm5YZ3NGQUVyc1YtZmdJNGd0T3k1RURRcEE4UjZ4bFJ3Wi1rNVgteHVHdDhFMA?oc=5",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "news",
       "tag": "news",
@@ -2576,32 +2602,6 @@ const CONTENT = {
       "dateTS": 1785665400.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ab3pjMTdzWGxNRnZsamZCdDl0MGNFT05nc0JRQXh2YnJUSTQzaG1aMm4zLVYwUDJZaDBHYzZFUVU3dEVKR2F1UTBlS3h5SjJuR0gwY19ISnVITlRQWG9IUDR4ZVNUWkVLek50TDZPa2FvTGo1UFRseEpGaEo4eVE?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Долар готується до нового стрибка: експерт назвав терміни та можливий курс - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "2 серпня 2026",
-      "dateTS": 1785654000.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1NmMWZzQ0VXVVRWR0NHdVVNdFBvSy1ISnZNRG5DYm1RUG5POTJCSGVTR2RSNkJKaWt3QmRudHhBR2tfRDhsc3otN05hSFpvTjNXV0lobExSWkZqMzUwRmxSb1F4QTZ1TXlhY1BYZEZQaHNuei15ODlabDR1SmZrT21pTjRtek1OT1BkUkRLdUhWeS1JeTZGeXE2eG53SFlWZE5tQTh0ekg2bUJaV2lBa21QVDJmWnZY0gG-AUFVX3lxTE44TkxvUzVzQzdQVTc4S3pwb3BQREJpSG42RGRmTWFpbVhFYUdVOTB1RmMzeWlnNWljN185UElMVGptMHZvZm5QdDFaQXVnVFQzSHI2anF2NUk1ZTd3b1BoZF9zOXRIbC1lV0RxV1FIbENGTEVQRkxzUVRsLV9kOWhselBaLUdERXVjNEdlMmV2dXlIZmxZNkJEZFhMcGpjd3UzTzBIZmhORXpKSjgtZkg0cUYzc1ZfT0ctSVBWZ1E?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "ТСН",
-      "title": "В Україні очікують новий стрибок цін: економіст назвав головні причини інфляції у серпні - ТСН",
-      "excerpt": "Згадка у виданні ТСН",
-      "date": "2 серпня 2026",
-      "dateTS": 1785654000.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUZYNVVGaHdWNUtQN0VRRWRlblNUU1ZXTEVsbVhXcEdKcUVqUXZrTUxnXzZQZnlvbDZrTlZ5VTE2dHhBQWE0bnQ4TXlnY0hPUEtrQWtqUXEtWnBxbTNpUVNNZTBMdVRjNGdOSnVwYW1VaHhvTEJJNUlFWE9tWU9PRG5KNUlnWUZ6cUtTSzZLdmh0NVY1Y0NVcktOSVVwUHhDeVpYcDJKb3BkWDRwTFM2djIxWTFNdFhmYlZNRVJrVTRwYVhzZjBhbXZnVznSAdIBQVVfeXFMTUhMR01GTzMxSFVtRnU1elB0V3JWaV9qOGRzWlRDVE5vampFVVRXcWx3NFBza0F3MzlXSHg0X09pdkNKd21QQ3R5OEI2ZHlBQmZKRnFYOTZQenJOelczUnRzUDdFeXN3TWVhOHFXVGZaM053VldEYzVVQ1psbzdUUmpMck84TkF2TElCRTdjaVhBWHphd3RwOEZra0ZVSTcyb1FWdzVFN1lHc1JISGhsN013bW1iVnVud3YtbUc3QlpHVlpPc18xTDdiTzB6V1NvRDFB?oc=5",
       "external": true,
       "featured": false
     }
