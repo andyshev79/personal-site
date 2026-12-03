@@ -1,8 +1,112 @@
-// Автоматично оновлено: 2026-12-02 05:14 UTC
+// Автоматично оновлено: 2026-12-03 09:38 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк долар відкриття 45.37 - 45.45",
+      "excerpt": "",
+      "date": "3 грудня 2026",
+      "dateTS": 1796286270.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1259",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD новий мінімум з березня минулого року - 1,081  Тиск зберігається по мірі приближення засід...",
+      "excerpt": "",
+      "date": "3 грудня 2026",
+      "dateTS": 1796285426.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1258",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "⚙️Промисловість України  В жовтні 2027: +7,8%м/м, -6,2%р/р За 10м2027: -3,8% (-1,1% за 9м2027)  С...",
+      "excerpt": "",
+      "date": "3 грудня 2026",
+      "dateTS": 1796284538.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1257",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "89% українських компаній планують підвищувати зарплати в 2027 році  34% компаній планують збільши...",
+      "excerpt": "",
+      "date": "3 грудня 2026",
+      "dateTS": 1796283203.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1255",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Україна в листопаді вивезла близько 1,49 млн т зернових і зернобобових – удвічі менше, ніж торік....",
+      "excerpt": "",
+      "date": "2 грудня 2026",
+      "dateTS": 1796223224.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1254",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк зростає 45.25 - 45.30 це максимум з минулої середи  Доречі, минулого четверга через канал...",
+      "excerpt": "",
+      "date": "2 грудня 2026",
+      "dateTS": 1796208980.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1253",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "За результатами листопада 2026 маємо рекордний дефіцит валютних операцій населення, як по готівці...",
+      "excerpt": "",
+      "date": "2 грудня 2026",
+      "dateTS": 1796201878.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1251",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Тепер офіційно:  Валютні інтервенції НБУ сягнули історичного рекорду - 6,708 млрд дол (+11,9%м/м)...",
+      "excerpt": "",
+      "date": "2 грудня 2026",
+      "dateTS": 1796200808.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1250",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -1198,113 +1302,22 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1121",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Індекс Долару (долар до портфелю світових валют з вільним обігом) добігає верхньої межі торгівель...",
-      "excerpt": "",
-      "date": "16 листопада 2026",
-      "dateTS": 1794827129.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1120",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "https://youtu.be/Wt0GhgKkSK8  00:00 головні інсайди цього відео 00:32 Тенденції тижня 9-14.11.26 ...",
-      "excerpt": "",
-      "date": "14 листопада 2026",
-      "dateTS": 1794686711.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1117",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ПАНІКА ВИДИХАЄТЬСЯ? (частина 3 - графіки)",
-      "excerpt": "",
-      "date": "14 листопада 2026",
-      "dateTS": 1794656771.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1112",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ПАНІКА ВИДИХАЄТЬСЯ? (частина 2)  РИНОК В ЦИФРАХ: Примітка...",
-      "excerpt": "",
-      "date": "14 листопада 2026",
-      "dateTS": 1794656408.0,
-      "readTime": "3 хв",
-      "url": "https://t.me/shevchyshyn_trends/1110",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ПАНІКА ВИДИХАЄТЬСЯ? (частина 1)   Тиждень пройшов очікува...",
-      "excerpt": "",
-      "date": "14 листопада 2026",
-      "dateTS": 1794656303.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1109",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Вже завтра у тижневому валютному огляді ЯК ДОВГО НБУ БУДЕ ТРИМАТИ КУРС ДОЛАРУ? ЧОМУ Й ДО ЯКИХ РІВ...",
-      "excerpt": "",
-      "date": "13 листопада 2026",
-      "dateTS": 1794592663.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1108",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Cсуко...🤬😢  «Дельта Вілмар Україна» 12 листопада зупинила всі виробничі потужності, зокрема олійн...",
-      "excerpt": "",
-      "date": "13 листопада 2026",
-      "dateTS": 1794561709.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1107",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "В аграріїв станом на 1 жовтня залишалося близько $2 млрд власних коштів, а до початку 2027 року, ...",
-      "excerpt": "",
-      "date": "13 листопада 2026",
-      "dateTS": 1794559169.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1106",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Politeka",
+      "title": "Курс валют у грудні: експерт назвав три сценарії для долара та євро - Politeka",
+      "excerpt": "Згадка у виданні Politeka",
+      "date": "2 грудня 2026",
+      "dateTS": 1796203800.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZUJxZlNKYUI4eWVEam9TUTFWd2EweER5YkVqbnF1OVNiTHd0eFA3SHQ2dEU5NTRQeDB2Z3lTZlRJUGRkU3lCTmRaM2Rlb2d5NjJfRENwR1lCNHlhOWxnazNVeFE3RndFbW0xdW9qdmpIY09kWXRHTXlENzc1U2xfZWpnM19HM1lacnlZNDJnZDZONTRkdnpSUVhMeF9IcmpjY1pPc3pBVTM3S2PSAasBQVVfeXFMT2VCcWZTSmFCOHllRGpvU1ExVndhMHhEeWJFam5xdTlTYkx3dHhQN0h0NnRFOTU0UHgwdmd5U2ZUSVBkZFN5Qk5kWjNkZW9neTYyX0RDcEdZQjR5YTlsZ2szVXhRN0Z3RW1tMXVvanZqSGNPZFl0R015RDc3NVNsX2VqZzNfRzNZWnJ5WTQyZ2Q2TjU0ZHZ6UlFYTHhfSHJqY2NaT3N6QVUzN0tj?oc=5",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,18 +1329,31 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHRHeEZ5UERXRmg0cVBNSlotcW41R2VYSVRMT1FabjVYbG1JYWRyOFlMZks2ZERlUUgtbV9JS2hlU3daR0NFYnlYdXUzRkIzX0ZhOTRLWE9maEtpbnc5cDV1OFZvem1YcE55SWtLYW9KUjlRX0dXZTU2bFFhM0RWb0FTSnAwT1YwaHlUNGw5SHVtOFhHNTRvRVdLaVVWaFBkQUp2ZmFKSFBpLUlIV19SMFotTURZbDJWeDAwTkt1ZmlrRG9Bb2RPYnpIVFZLV2JXUXfSAdcBQVVfeXFMTndaX2tJSzdaT2ZYNVVsakNvbnA3dTgxc1BMV1k0ck81bGRacmhoSHdqenRBUjhwZHA0Z0xITHJya214SW5LNmZhTHNwdkdvbmZ6Zk9zaUc3MTN3Z2ZOR2pRSEU1VmdfQU9JV0NvSktNVFlVOWd5bVZiWVBRY1BiWG5jOWF4WEVRa096S3dFWEgzci01Y1NqY2pIcEVDOTRoOXl3dXEtX0d4SklWNDZzM2lKMW9VZzF1dTJHT1hTWDhHU3lqamQ4WXI4aGhZTko1bWVuRHFkanM?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
       "tag": "news",
-      "tagLabel": "Ukr.net",
-      "title": "Українці скуповують золото, але продають срібло: аналітик про розворот на ринку металів - Ukr.net",
-      "excerpt": "Згадка у виданні Ukr.net",
-      "date": "30 листопада 2026",
-      "dateTS": 1796057104.0,
+      "tagLabel": "Главред",
+      "title": "Долар по 47 гривень і вище: фінансисти дали прогноз курсу валют на грудень 2026 - Главред",
+      "excerpt": "Згадка у виданні Главред",
+      "date": "1 грудня 2026",
+      "dateTS": 1796118060.0,
       "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxadzFSVGZpcTFzOWV5WlMwaC1jbjUxX0ZGTmxtVngwcEc2SE56WUgwZ3I0SklWbEtIc2NSSm5YZ3NGQUVyc1YtZmdJNGd0T3k1RURRcEE4UjZ4bFJ3Wi1rNVgteHVHdDhFMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEw3YkQ4TDMyWTU4b0xaTHRIVmF3cTdnaGpzWDg5X3dZbjRXelNBYW1BSEVQSFROaGZUVE1QOV82VzRXWXFnekR4SHNueGV3WFZzOVlzeUFhdEtQYkpBZTM3X2RLbkZlMFZuSjJMRUdsTTJlcjc0ZVdhOHRsaWs3MkwyLUlsZmhsdGZySEFZemRoaFN2ZVlpZjNqdGxjNHdhYms2N05PejFPbUxnM1AyWHVWWdIBuAFBVV95cUxPYzc2ckJwc2ZkV21hTkZCemstMDV4R2JEel9SRVhfNWJRTWVuWHlZRWJYWHlsTXBfRVJqUE9JbWV3SFREWFR2UHNrbi1GUXpkLUNqMW9odXJxQ3paWjhxOFRWMlhyaTVQMWlvbEo5VFcwMF9uRmZyWUJmTk5NLVZrRlNYTFNRYVQyNm5NLVV1eHdjd2ZfTjdBWGNpT0ZRYU5qLU9zdUIyRjFtQTFVVS1ScmwyaS1zMWZ6?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "MY.UA",
+      "title": "Курс валют на 1 грудня: скільки коштують долар, євро та злотий - MY.UA",
+      "excerpt": "Згадка у виданні MY.UA",
+      "date": "1 грудня 2026",
+      "dateTS": 1796104055.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWnpzaW5nRVl6WWQ0SlhEVnlScTNRQzNpNmlrY3psbWRZVjRiWHprOHdjLVRkUGd0bTdsOVJzczRqZnRHcWo4ZV9HWjRJS01rdWxTU1VLellJaElJZmNieU1TRVY3NTh1ck1uYzVtYWIzRHRXRkV3cGd1dG0wTWtKNU9pNWEwVk1fcVN5d1h1R1dKRms3TjlrdlNhQmVCVUhGUFd0aHlIRXRFMVRGblBldV9NUVl2OFRoN1JpLUVsSU04VjA0SjR4ZE1BLUpmbXQtdlF0aE82MnTSAagBQVVfeXFMTnVERU03SDNaWmlWaldQNlNzUXF0UC1GMzZZNVlSUjIwc2tmOUFlbEZWVWFtYkJRYV91aEZvLTNSUVBNQjRNNFRfem8xeHctM0dCMjVDV3JIc1lhVGYwQmJCd1lYT3g3Y3NCTnRMcGM4QTQzWkJzOU1KN0dQWFhyOHl0MXNWU053V3UtYXhIbVZTT0duRnRySUJDYzVBaDVpcVJYaW9NVG9W?oc=5",
       "external": true,
       "featured": false
     },
@@ -1342,7 +1368,20 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zcm1qMXJtOFpJS0d3WFlaSkxXUlpKWEtubDZOZXpFVDE2X3A2dzAxdkhRVjhGWjBxUFNTcm5LajdweEtPaE1hdWF3a0JLUXR6RkVBbHJZSV9sNG5VVm1yajlta1NoSGF1?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Ukr.net",
+      "title": "Українці скуповують золото, але продають срібло: аналітик про розворот на ринку металів - Ukr.net",
+      "excerpt": "Згадка у виданні Ukr.net",
+      "date": "30 листопада 2026",
+      "dateTS": 1796057104.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxadzFSVGZpcTFzOWV5WlMwaC1jbjUxX0ZGTmxtVngwcEc2SE56WUgwZ3I0SklWbEtIc2NSSm5YZ3NGQUVyc1YtZmdJNGd0T3k1RURRcEE4UjZ4bFJ3Wi1rNVgteHVHdDhFMA?oc=5",
+      "external": true,
+      "featured": false
     },
     {
       "source": "news",
@@ -2563,45 +2602,6 @@ const CONTENT = {
       "dateTS": 1785740400.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEg5T3kyTU1kcGdmNWVOcU5aZ3lmS3hwRHBtODQ3QXRVTkEwRnhxNHMydWpKaHEzN0ZtbXVlamY4SnQwdlI4Z21lLXEyOHlRNG5oMDJnTW52VjR0SU83d040MnNjWkZxeU43R2ZJY0d1cE5CV3o5UlVJZ1hsUkhzN19wU01wMlVEVjJSRG12bElxUVpfR1lmVHZSU0lRclQyN0dqTnFOYi11WjdqM1pPdG45OXREQWtw0gG-AUFVX3lxTFAwY3RsQTZjVkNLdm9ReVZ2a2tIcjZnb1h6eU8ySG8xUzQ0bDZJUW1SblZGdG9rTlMya0lhLVREMGdQblBJeGpyUmZMR245ZkRBMVJIVHMzS3ZHOWRCaVN0QlBueXBoLXhhSFU0alVFd1owRjFIRUZ6Y2NGc0dPZEtYMTdOdUZxM2ExYno4cVAxS2J5dVpBLWVnRlR3TE1uaWwyTW9VWHlSZmZPQ3gwQnRjWmhUbnBMOFpjd1BuQUE?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Долар готується до нового стрибка: експерт назвав терміни та можливий курс - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "2 серпня 2026",
-      "dateTS": 1785694880.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOE5Mb1M1c0M3UFU3OEt6cG9wUERCaUhuNkRkZk1haW1YRWFHVTkwdUZjM3lpZzVpYzdfOVBJTFRqbTB2b2ZuUHQxWkF1Z1RUM0hyNmpxdjVJNWU3d29QaGRfczl0SGwtZVdEcVdRSGxDRkxFUEZMc1FUbC1fZDlobHpQWi1HREV1YzRHZTJldnV5SGZsWTZCRGRYTHBqY3d1M08wSGZoTkV6Sko4LWZINHFGM3NWX09HLUlQVmdR0gG-AUFVX3lxTE44TkxvUzVzQzdQVTc4S3pwb3BQREJpSG42RGRmTWFpbVhFYUdVOTB1RmMzeWlnNWljN185UElMVGptMHZvZm5QdDFaQXVnVFQzSHI2anF2NUk1ZTd3b1BoZF9zOXRIbC1lV0RxV1FIbENGTEVQRkxzUVRsLV9kOWhselBaLUdERXVjNEdlMmV2dXlIZmxZNkJEZFhMcGpjd3UzTzBIZmhORXpKSjgtZkg0cUYzc1ZfT0ctSVBWZ1E?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "ТСН",
-      "title": "Економіст попередив про новий стрибок долара: за яких умов курс перевищить 46 гривень - ТСН",
-      "excerpt": "Згадка у виданні ТСН",
-      "date": "2 серпня 2026",
-      "dateTS": 1785675600.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0pkUW1ueWZKeHY5RDJaX2ZaOThUcWtEZmUwc1JvZkJjUG1zZVpEWUlHdjMxS2JBb1VPRGxSUzcxSkZ2dU8zbzBPTk82Y2E3UmUwRXhDRHlBY2ZfcE5QdHFLVnM1UVZRTTB1a1hqRzBnRkRzZmhtVXlYaUVIQW5DWHEzME5vZDVrel80eEF2OXpqcF81VWNhSkJBU1o3d1lOSUN1bEJkdnIxMkt1S1JNOEQ5RG5xb3oxTHRpaEt4ZGFMbUHSAcgBQVVfeXFMUFR1UzJ5TVVfdDZnc2pWTlFXVUZBbVA4cDZLa3d0N3ExV0xJS3RWOFN6dDU4VTk0eUUyM1hTeWtoYVpHd3hocEhpTEdIb3NYa2UxYlR3NWJmZjYzR3pydjNUa3hxSFBXcFV2NFk3V2JCVTBqRndTVFp6S1NqUlVBaUM4X253VHViaXRIS0hEYnl0WTVKWWgyenQ3akd5UnRqWGUzbkZjNktDc0cwUEJiNURxU0JxNkJxZjZWTDhzc0t5cS1QOVprc2E?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "cryptos.tv",
-      "title": "Економіст попередив про новий стрибок долара: за яких умов курс перевищить 46 гривень - cryptos.tv",
-      "excerpt": "Згадка у виданні cryptos.tv",
-      "date": "2 серпня 2026",
-      "dateTS": 1785665400.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ab3pjMTdzWGxNRnZsamZCdDl0MGNFT05nc0JRQXh2YnJUSTQzaG1aMm4zLVYwUDJZaDBHYzZFUVU3dEVKR2F1UTBlS3h5SjJuR0gwY19ISnVITlRQWG9IUDR4ZVNUWkVLek50TDZPa2FvTGo1UFRseEpGaEo4eVE?oc=5",
       "external": true,
       "featured": false
     }
