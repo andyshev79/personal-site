@@ -1,8 +1,86 @@
-// Автоматично оновлено: 2026-12-04 16:32 UTC
+// Автоматично оновлено: 2026-12-05 16:42 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "https://youtu.be/K6Y1Wl0e6Pc  00:00 Вступ 00:35 Результати тижня 30.11 - 05.12 04:18 Міжбанк бала...",
+      "excerpt": "",
+      "date": "5 грудня 2026",
+      "dateTS": 1796482592.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1280",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 5 - Бон...",
+      "excerpt": "",
+      "date": "5 грудня 2026",
+      "dateTS": 1796482554.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1279",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 4 - гра...",
+      "excerpt": "",
+      "date": "5 грудня 2026",
+      "dateTS": 1796482422.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1276",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 3)  ОЧІ...",
+      "excerpt": "",
+      "date": "5 грудня 2026",
+      "dateTS": 1796482334.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1275",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 2)  РИН...",
+      "excerpt": "",
+      "date": "5 грудня 2026",
+      "dateTS": 1796482284.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1274",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 1)  Гру...",
+      "excerpt": "",
+      "date": "5 грудня 2026",
+      "dateTS": 1796482263.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1273",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +92,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1272",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1224,87 +1302,22 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1140",
       "external": true,
       "featured": true
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "БАНКИ ЛІДЕРИ КРЕДИТУВАННЯ 9М2026 (млрд грн)  Лідери кредитування юридичних осіб.  Всього за 9м202...",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794916155.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1139",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "СТРОКОВІ ДЕПОЗИТИ У ВЕРЕСНІ 2026  ПО БАНКАМ   Строкові депозити в гривні зросли на +₴3,12 млрд у ...",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794915237.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1138",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "СТРОКОВІ ДЕПОЗИТИ НАСЕЛЕННЯ ЗА 9М2026 ПО БАНКАМ (млрд грн)  ГРИВНЯ:  Всього по банківському секто...",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794914756.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1137",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Темпи скорочення чистого прибутку банків за 9м2026 прискорились до 33,3%",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794911182.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1135",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ЗА 9м2026 БАНКИ ВТРАТИЛИ ТРЕТИНУ ПРИБУТКІВ   Скорочення чистого прибутку банків за 9м2026 прискор...",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794911061.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1134",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Строкові вклади: +4,9 млрд грн (+1,0%), але їхня частка лише 32,8%.",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794905980.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1131",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Слово і Діло",
+      "title": "Перехід Нацбанку від долара до євро: що зміниться для українців і чи вплине це на курс гривні - Слово і Діло",
+      "excerpt": "Згадка у виданні Слово і Діло",
+      "date": "4 грудня 2026",
+      "dateTS": 1796389440.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHZtWENNTzk1aXBJSEx2ZEJfdjNpQWVQU3hYUkhRdnYxeXBscGx1UEZlcVJMUVJySzJQalJKSndHU0RwT0J6cUdwdUxpeGdTUVR6TnRfZ0pnQ2FMc0ZIWTFvM3lWUWthak1tdTk1TFg0RTRMV2pBUkJ5aHQ2cjZObHdiXzFZZ3NHNk5Ja1JOWTVpNzRTTHpVT1R6c1Z0czR4RHlHVnhLR2h3TVg5NkFWWmYxNEZ1Y3Vld1R5Vl9vN0N0RVA0c1ZZNzhaXzh3QdIB0wFBVV95cUxPVkVLTTZzaUpSOXNWSFVWMUNIb2Zwd0Rac24wUUhWbUpRTXhld3J4M0hRYkxEdXNJUnhkTGhUYVB0dE04QVo5b3ZCRjZJVERDaEVwLWJmQ1Z6U0U2dURNUnRJVEJGa0tkYVZTYkhKMkJQcGN2RWZtd0ZmMERNZlFnNUMzM0xuYU1ObG1qYUlYS2pWOEZlRnNmQzEtb2Y0Rmd6ZVZ0WWxxR3pYcG1DdzRZeUVkWmtsNGZCV25uQ1h0Mnh1SHNIMW5lVXQzY3ZUZHJWcUpv?oc=5",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1366,7 +1379,7 @@ const CONTENT = {
       "date": "30 листопада 2026",
       "dateTS": 1796057104.0,
       "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zcm1qMXJtOFpJS0d3WFlaSkxXUlpKWEtubDZOZXpFVDE2X3A2dzAxdkhRVjhGWjBxUFNTcm5LajdweEtPaE1hdWF3a0JLUXR6RkVBbHJZSV9sNG5VVm1yajlta1NoSGF1?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxadzFSVGZpcTFzOWV5WlMwaC1jbjUxX0ZGTmxtVngwcEc2SE56WUgwZ3I0SklWbEtIc2NSSm5YZ3NGQUVyc1YtZmdJNGd0T3k1RURRcEE4UjZ4bFJ3Wi1rNVgteHVHdDhFMA?oc=5",
       "external": true,
       "featured": false
     },
@@ -1379,7 +1392,7 @@ const CONTENT = {
       "date": "30 листопада 2026",
       "dateTS": 1796057104.0,
       "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cmxadzFSVGZpcTFzOWV5WlMwaC1jbjUxX0ZGTmxtVngwcEc2SE56WUgwZ3I0SklWbEtIc2NSSm5YZ3NGQUVyc1YtZmdJNGd0T3k1RURRcEE4UjZ4bFJ3Wi1rNVgteHVHdDhFMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zcm1qMXJtOFpJS0d3WFlaSkxXUlpKWEtubDZOZXpFVDE2X3A2dzAxdkhRVjhGWjBxUFNTcm5LajdweEtPaE1hdWF3a0JLUXR6RkVBbHJZSV9sNG5VVm1yajlta1NoSGF1?oc=5",
       "external": true,
       "featured": false
     },
@@ -2591,22 +2604,22 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTTU0OHBTUEtQRWxGWThsTUlZejVCZnp4aHBmUFlaeW5qQWpaRE91YlliOGRVQlc2S2xEU0I2dVh1akdzcjVyNW84aVc2eUNqR1NsWXdQYnR1YUsySkI0SmVGaXJZTFlJZk45SG1UTTN3RG5yRFdweVRRa09GTDZHd3E1QnB3czVCQkM5ODRqS1Jxd08td2xLTlp5SEd0VVpNRzNYdVJlUjY3ckxFU0tydA?oc=5",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Врожай під загрозою: в Україні різко підскочать ціни на один базовий овоч - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "3 серпня 2026",
-      "dateTS": 1785740400.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEg5T3kyTU1kcGdmNWVOcU5aZ3lmS3hwRHBtODQ3QXRVTkEwRnhxNHMydWpKaHEzN0ZtbXVlamY4SnQwdlI4Z21lLXEyOHlRNG5oMDJnTW52VjR0SU83d040MnNjWkZxeU43R2ZJY0d1cE5CV3o5UlVJZ1hsUkhzN19wU01wMlVEVjJSRG12bElxUVpfR1lmVHZSU0lRclQyN0dqTnFOYi11WjdqM1pPdG45OXREQWtw0gG-AUFVX3lxTFAwY3RsQTZjVkNLdm9ReVZ2a2tIcjZnb1h6eU8ySG8xUzQ0bDZJUW1SblZGdG9rTlMya0lhLVREMGdQblBJeGpyUmZMR245ZkRBMVJIVHMzS3ZHOWRCaVN0QlBueXBoLXhhSFU0alVFd1owRjFIRUZ6Y2NGc0dPZEtYMTdOdUZxM2ExYno4cVAxS2J5dVpBLWVnRlR3TE1uaWwyTW9VWHlSZmZPQ3gwQnRjWmhUbnBMOFpjd1BuQUE?oc=5",
-      "external": true,
-      "featured": false
     }
   ],
   "youtube": [
+    {
+      "source": "youtube",
+      "tag": "youtube",
+      "tagLabel": "YouTube",
+      "title": "ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ",
+      "excerpt": "Грудень розпочато. Місяць традиційного припливу гривні до кишень державних підрядників, бізнесу й людей… кому повезе.\n\nНезважаючи на традиційне очікування зростання долара до гривні у грудні, яке сиди",
+      "date": "5 грудня 2026",
+      "dateTS": 1796481896.0,
+      "readTime": "відео",
+      "url": "https://www.youtube.com/watch?v=K6Y1Wl0e6Pc",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "youtube",
       "tag": "youtube",
@@ -2618,7 +2631,7 @@ const CONTENT = {
       "readTime": "відео",
       "url": "https://www.youtube.com/watch?v=DbJ56AWMZWQ",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "youtube",
