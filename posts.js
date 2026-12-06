@@ -1,8 +1,21 @@
-// Автоматично оновлено: 2026-12-05 16:42 UTC
+// Автоматично оновлено: 2026-12-06 16:43 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "🌐 МВФ домовився з Україною на рівні персоналу про 2-й і 3-й перегляди програми. Це близько 1,6 мл...",
+      "excerpt": "",
+      "date": "6 грудня 2026",
+      "dateTS": 1796569590.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1281",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +27,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1280",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1289,19 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1141",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Як НБУ гривню тримав..., чи ринок шатав (потрібне підкреслити) Міжбанк долар 45.20 - 45.28 Й це н...",
-      "excerpt": "",
-      "date": "17 листопада 2026",
-      "dateTS": 1794921982.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1140",
-      "external": true,
-      "featured": true
     }
   ],
   "news": [
