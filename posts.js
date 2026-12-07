@@ -1,8 +1,99 @@
-// Автоматично оновлено: 2026-12-06 16:43 UTC
+// Автоматично оновлено: 2026-12-07 21:13 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Цифра дня: частка операцій купівлі готівкової валюти населенням досягла найменшого рівня з початк...",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796659912.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1289",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Найбільш популярною готівковою валютою серед українців у листопаді 2026 став долар.  🇺🇸 Українці ...",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796659529.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1288",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжнародні резерви України збільшилися на 7,3 млрд дол до 56,4 млрд дол за підсумками листопада  ...",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796654102.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1286",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк долар відкат до 44.97 - 45.01",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796648988.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1285",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "На вихідних ставки на Полімаркеті на військові дії рф проти якоїсь країни ЄС до 31 грудня 2026 ся...",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796637991.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1284",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Співвідношення смертей до народжуванності в Україні за 1П2026р.  Український схід, та сама «росій...",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796635454.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1283",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Крупные биржи США сегодня открыли возможность торговли 23/5 (23 торговых часа 5 дней в неделю), з...",
+      "excerpt": "",
+      "date": "7 грудня 2026",
+      "dateTS": 1796634448.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1282",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +105,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1281",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1211,97 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1148",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Мінфін вперше з липня залучив євро по валютним військовим ОДВП (розміщення 17.11.26)  Доходність ...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1795012634.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1147",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Міжбанк з вау-ефектом 45.08 - 45.16  десь тут регулятор відкуповує валюту",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1795006839.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1146",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Можна нескінченно дивитися на те, як завантажується GTA VI (210 ГБ), як залучає фінансування Anth...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1795004653.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1145",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Ох й злі, я б навіть би сказав підступні, ті дядьки з НБУ... 🤪 долар на міжбанку в моменті 45.11 ...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1795004330.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1144",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ОВДП рулять, а момент коли НБУ проведе керовану девальвацію ви ніколи не взнаєте ... але я буду п...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1795001921.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1143",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Заяви голови Нацбанку Пишного на щорічних загальних зборах Європейської Бізнес Асоціації (AGMM 20...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1794996351.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1142",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Кабінет міністрів найближчим часом розгляне зміни до макропрогнозу на 2027 рік, але вони не матим...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1794995730.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1141",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1425,19 +1425,6 @@ const CONTENT = {
     {
       "source": "news",
       "tag": "news",
-      "tagLabel": "finway.com.ua",
-      "title": "Шевчишин: поточний курс гривні привабливий для купівлі валюти - finway.com.ua",
-      "excerpt": "Згадка у виданні finway.com.ua",
-      "date": "23 листопада 2026",
-      "dateTS": 1795436818.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YeXEtMXU0dmx1Y3NhNURPQXB1VlBpOTZWVFp4WE1tV0F1ZTZBNjBLZGtnc2EweTU3QjlFaWpibkFaMXRBYzktVE9jalU2cGVaQ09rQlhVTGhzRWhSajd0b3VoZFU4SVFJZU1LckZRQXktU0thYzdF?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
       "tagLabel": "MY.UA",
       "title": "Не поспішайте купувати валюту: експерти пояснили, як зберегти заощадження - MY.UA",
       "excerpt": "Згадка у виданні MY.UA",
@@ -1471,6 +1458,19 @@ const CONTENT = {
       "dateTS": 1795420804.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXNwaUx5M0FldUxOanZYUzRaM09DWmlrNXFXVG1yVVBDVHdNa0pHLVRudm5oS1VIaEU2RmFKRmJhaV9NVUFfQzEzNEJzMlhMTFRpV25fNDRoQ3c3dXhwQjh2bm1yM0ltcm9seDBaVkRiR0xWVUFvUWN1RTFJOC16VXBUOGRTNUNUV1pYemZHYkxscTFDMFlIdmpfdDh0MzZRMmUtVXRZRzVISlJBcUpEZ29nRWtYdUxoSExqMGdmT3Q?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "finway.com.ua",
+      "title": "Шевчишин: поточний курс гривні привабливий для купівлі валюти - finway.com.ua",
+      "excerpt": "Згадка у виданні finway.com.ua",
+      "date": "23 листопада 2026",
+      "dateTS": 1795420800.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YeXEtMXU0dmx1Y3NhNURPQXB1VlBpOTZWVFp4WE1tV0F1ZTZBNjBLZGtnc2EweTU3QjlFaWpibkFaMXRBYzktVE9jalU2cGVaQ09rQlhVTGhzRWhSajd0b3VoZFU4SVFJZU1LckZRQXktU0thYzdF?oc=5",
       "external": true,
       "featured": false
     },
