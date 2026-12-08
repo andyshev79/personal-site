@@ -1,8 +1,86 @@
-// Автоматично оновлено: 2026-12-07 21:13 UTC
+// Автоматично оновлено: 2026-12-08 19:55 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD намагається відновлюватись Зараз вперся в сильний супротив.  Головний драйвер - рішення ФР...",
+      "excerpt": "",
+      "date": "8 грудня 2026",
+      "dateTS": 1796748134.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1295",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Сьогодні літак США з Риги знов завітав на кілька годин до Москви, й потім до Пітера.  Улетів наче...",
+      "excerpt": "",
+      "date": "8 грудня 2026",
+      "dateTS": 1796744725.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1294",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Іран оголосив загальнонаціональний вихідний заради... економії палива.  Американська морська блок...",
+      "excerpt": "",
+      "date": "8 грудня 2026",
+      "dateTS": 1796735904.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1293",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк долар 45.07 - 45.12  Коливаємось з підвищенням після вчорашнього загону вниз.  Проникненн...",
+      "excerpt": "",
+      "date": "8 грудня 2026",
+      "dateTS": 1796729923.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1292",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "На світовому ринку зміна лідерів.  Ринок облігацій в юанях перевищив ринок в євробондах. South Ch...",
+      "excerpt": "",
+      "date": "8 грудня 2026",
+      "dateTS": 1796725222.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1291",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "TOP50 фінансових застосунків у Європі Відразу 5 українських фінтехів в рейтингу, на чолі з Моноба...",
+      "excerpt": "",
+      "date": "8 грудня 2026",
+      "dateTS": 1796719631.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1290",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +92,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1289",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1224,87 +1302,35 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1155",
       "external": true,
       "featured": false
-    },
+    }
+  ],
+  "news": [
     {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Суко до слез 44.90 - 45.02",
-      "excerpt": "",
-      "date": "19 листопада 2026",
-      "dateTS": 1795096507.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1154",
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Слово і Діло",
+      "title": "Українці скуповували валюту через страх девальвації: чи варто зараз зберігати заощадження в доларах - Слово і Діло",
+      "excerpt": "Згадка у виданні Слово і Діло",
+      "date": "8 грудня 2026",
+      "dateTS": 1796728740.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWG9ROXk3eGFSODVjQ0VHanBNVUxtMGo3NF95T0NDVXNIckljU1NJSkFVdDJuc0NaZVlqanJuazNtbWxtaDlELWZCaW8yel9SUlp5Vkh5enlicVlGN25nU3J4TmxQWnJGQXBySVJTdnVZZDBiRlVjT0haRkJTWkJKbkFhal9yelo1T1J6UWNuQ3QzVGY0NXY5M1k4WmJha2dxTHZOQXdLQTVEVmVyY1RFQVQ2QTZMelZDT3NaZWl5VEVWSVVpVUtlamV1THJ6UkhXOGdIYkNfUnM5ZVhyQUZEdHdNS05tclpLeDFSeHc1aEvSAfYBQVVfeXFMTTNfVS1EQXhuaGFFRlAtN2pGSUtYMnJIMEdvWVlCUW5xZ1ZzWVlWVHJOSzY2V09BV1pmdklpVG9vTG9NVGZPVkVUSm9QbmlxZ0tVT1o2Y0dYdk43bTZLQnNxcW1zbFI0NjJyNU9RWTZuTWhoZ1pNRHR6azV0em9xdXYwNHdVTlR5OTl5bFdNbm10N1BNMnJPN1NaRXdTQjlDYzJWTXhTYjZ2OVBadnNYWnJUSXdrZmdHTWZQRjVUQ0M3LXVVaEh6M2tEV2piZDZ6SzVjNnh5SHhGYzdzTmU2VUVFWnhnWHZXWDZWbUdzRFRLc3Y3UVVn?oc=5",
       "external": true,
       "featured": true
     },
     {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Зустріч в Шенчжені Трампа-Сі-путіна була реперною точкою  за якою я слідкував, бо було зрозуміло,...",
-      "excerpt": "",
-      "date": "19 листопада 2026",
-      "dateTS": 1795096477.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1153",
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Євро замість долара: що зміниться в обмінниках та як рахуватимуть курс 2027 року - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "8 грудня 2026",
+      "dateTS": 1796724029.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcWJZNzd1LWRuTnBnOE41akJDaUdaVlpHYTBreGhmTV9XRWV6V1gtR0VxazY3Z2Mtd00zTVA1dkNHUnluaGFURGtSLVhFODFhQ0FIeWJuTHZVbldyOTM0dFI5cWRybWxjOUVJSFZJWk1fY2FxRVdoTTM1MS1kc3g4SUpsenZWWmp1VFRrUWhQVzBoX0huWW5SRW1BVlpqSUlnYXA3LTRaVWdDMmdsMHVXNy1iMWxpX2FLZ2pIYk1URkRuOEHSAcgBQVVfeXFMTktTdnNkQjdaXzQwbWZEakxZY1lfeTRERl9NallJMENTS1kyNTJiNUphNE9WSEtIc0x1dWxQaHprSjFHbGtGX0t6Q3c1emNQR2NnelVsQjNZZ244Q0w3TnJvdGhUUHFMdTF0LTRrLXRLbGlpOUUxSVdzUjJsdG1YVWFtNFNCWmdjcS1jLVpOVEQ4SmNPN2NMVkNka2c0YUo2MDlBUzlKWVJHY3JKdVdORUFScTlSclljaUc3VWczYkUyVjVzQl8ya0w?oc=5",
       "external": true,
       "featured": false
     },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Гривня на міжбанку 45.00 - 45.05  Будь я якимось пропогандистом, написав би щось на кшталт: гривн...",
-      "excerpt": "",
-      "date": "19 листопада 2026",
-      "dateTS": 1795094924.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1152",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Долар на міжбанку дійшов до ручки )) 45.04 - 45.08",
-      "excerpt": "",
-      "date": "19 листопада 2026",
-      "dateTS": 1795087518.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1151",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Міжбанк долар зранку  45.10 - 45.16  Все для імпортерів.  Я більше скажу, на ринку Казначейство п...",
-      "excerpt": "",
-      "date": "19 листопада 2026",
-      "dateTS": 1795080777.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1150",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ГРАФІК ВИПЛАТ ПО ЗОВНІШНЬОМУ БОРГУ УКРАЇНИ: ГОЛОВНЕ НАВАНТАЖЕННЯ — 2029–2036 РОКИ  - У 2026 Украї...",
-      "excerpt": "",
-      "date": "18 листопада 2026",
-      "dateTS": 1795019589.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1148",
-      "external": true,
-      "featured": false
-    }
-  ],
-  "news": [
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1342,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHZtWENNTzk1aXBJSEx2ZEJfdjNpQWVQU3hYUkhRdnYxeXBscGx1UEZlcVJMUVJySzJQalJKSndHU0RwT0J6cUdwdUxpeGdTUVR6TnRfZ0pnQ2FMc0ZIWTFvM3lWUWthak1tdTk1TFg0RTRMV2pBUkJ5aHQ2cjZObHdiXzFZZ3NHNk5Ja1JOWTVpNzRTTHpVT1R6c1Z0czR4RHlHVnhLR2h3TVg5NkFWWmYxNEZ1Y3Vld1R5Vl9vN0N0RVA0c1ZZNzhaXzh3QdIB0wFBVV95cUxPVkVLTTZzaUpSOXNWSFVWMUNIb2Zwd0Rac24wUUhWbUpRTXhld3J4M0hRYkxEdXNJUnhkTGhUYVB0dE04QVo5b3ZCRjZJVERDaEVwLWJmQ1Z6U0U2dURNUnRJVEJGa0tkYVZTYkhKMkJQcGN2RWZtd0ZmMERNZlFnNUMzM0xuYU1ObG1qYUlYS2pWOEZlRnNmQzEtb2Y0Rmd6ZVZ0WWxxR3pYcG1DdzRZeUVkWmtsNGZCV25uQ1h0Mnh1SHNIMW5lVXQzY3ZUZHJWcUpv?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -2578,32 +2604,6 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUduTll4TlFjQjlWQ3Zvdk1vLXhTV3RMbThFNWlTRVoyWm51eEZyaU5BS1NRLWFOY3VlYTAydmhmYnFOYXZKWFdNWHphZzdwaV9UM0EzMDl0c3diMFlWQmFQbGtuOWRsdU1tR0FtQmEtQk43UE5EM1AxWHVFV0hEdlJwME1ZTVBNdTNpckY1VXNjQ0FMTXRWX0N5R1M1dWdOVGY2bDNGMS1hZFMtSHlYRE8zM3VVWDlPakdEZU9kUWIzRmpfSjcw0gHGAUFVX3lxTE84dlZnRHFfYzBSRVZoR3BaWllxSVhsTGF0eEdSXzdYdjk4RGVscGZnSHBfWVl3OHQzOTI0MGFpTkhsb1E4WHN5eDZQZU5FOFBVMlZtNEt0TVY5TjJ2ZHBWSWRqUGdBZ1V0X2FaMFBBUm1wZVo5U2pSXy11ekxRb2ZSQThHcndqZ0tsbnZramw3bmFTdk5RMmF6dXRSTl9ZQUZTOW4xbzRxUXFFU0w2eGdvMVgtQ0V5bXNlZDBYdmMxWXdqVjlkdw?oc=5",
       "external": true,
       "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "УНІАН",
-      "title": "До 46 гривень за долар: аналітик пояснив, чому гривня ризикує ослабнути вже у серпні - УНІАН",
-      "excerpt": "Згадка у виданні УНІАН",
-      "date": "3 серпня 2026",
-      "dateTS": 1785749400.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOME5qelBEdFVlWU1CU3RJV2hpXzZHOGtaaE1FMzlPMzBaczlQaGxSeVMxWEVyRWV6MEliWDNFclQtblMtVy1KRGhrejBxanFqNjBkc2xjWkI5dDIzQmxsYUF4UkpkekN4c2NkSkV6VEZWblFBUWpnWWV1OHYtcGxUYXYzbFZVeDRfZi1tR1NJWVd0M3dabU93U1RJTlV0RXlGaFdiUnIyVnVYQVZ3SWFLSG5BT0w3ZW9iOXBJMkZ4R1QzYVFOTk1qQU9GWHpZYnJjYTc5YWIxZEMxWWltanBzd0RvUHFKQlVrb091WUEwb1FFYlphRWZSeGN30gH6AUFVX3lxTE4wTmp6UER0VWVZTUJTdElXaGlfNkc4a1poTUUzOU8zMFpzOVBobFJ5UzFYRXJFZXowSWJYM0VyVC1uUy1XLUpEaGt6MHFqcWo2MGRzbGNaQjl0MjNCbGxhQXhSSmR6Q3hzY2RKRXpURlZuUUFRamdZZXU4di1wbFRhdjNsVlV4NF9mLW1HU0lZV3Qzd1ptT3dTVElOVXRFeUZoV2JScjJWdVhBVndJYUtIbkFPTDdlb2I5cEkyRnhHVDNhUU5OTWpBT0ZYellicmNhNzlhYjFkQzFZaW1qcHN3RG9QcUpCVWtvT3VZQTBvUUViWmFFZlJ4Y3c?oc=5",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Vesti Ua",
-      "title": "Курс долара у серпні: економісти пояснили, до чого готуватися - Vesti Ua",
-      "excerpt": "Згадка у виданні Vesti Ua",
-      "date": "3 серпня 2026",
-      "dateTS": 1785741000.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTTU0OHBTUEtQRWxGWThsTUlZejVCZnp4aHBmUFlaeW5qQWpaRE91YlliOGRVQlc2S2xEU0I2dVh1akdzcjVyNW84aVc2eUNqR1NsWXdQYnR1YUsySkI0SmVGaXJZTFlJZk45SG1UTTN3RG5yRFdweVRRa09GTDZHd3E1QnB3czVCQkM5ODRqS1Jxd08td2xLTlp5SEd0VVpNRzNYdVJlUjY3ckxFU0tydA?oc=5",
-      "external": true,
-      "featured": false
     }
   ],
   "youtube": [
