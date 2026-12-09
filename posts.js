@@ -1,8 +1,86 @@
-// Автоматично оновлено: 2026-12-08 19:55 UTC
+// Автоматично оновлено: 2026-12-09 22:57 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Рішення ФРС США по ставці: +0,25 б.п.    ▫️ 4.00%-4.25% (очікування 4.00%-4.25%)  Ринок США різко...",
+      "excerpt": "",
+      "date": "9 грудня 2026",
+      "dateTS": 1796843063.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1303",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Митниця опублікувала оперативні дані по зовнішній торгівлі товарами за 11м2026 (дивись інфографік...",
+      "excerpt": "",
+      "date": "9 грудня 2026",
+      "dateTS": 1796830352.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1300",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "БУДІВНИЦТВО В ЖОВТНІ 2026: 🔻-28,2% м/м 🔻-5% р/р 🔻-4,9% пер/пер  Драйвер падіння - обвал інженерни...",
+      "excerpt": "",
+      "date": "9 грудня 2026",
+      "dateTS": 1796821273.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1299",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ІНФЛЯЦІЯ У ЛИСТОПАДІ 2026: +1,3% порівняно з попереднім місяцем та +12,0% – у річному вимірі (до ...",
+      "excerpt": "",
+      "date": "9 грудня 2026",
+      "dateTS": 1796819938.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1298",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Цікава ситуація по Біткоїну.  Коридор накопичення для ривку. Якщо виход вгору, то побачимо поверн...",
+      "excerpt": "",
+      "date": "9 грудня 2026",
+      "dateTS": 1796809602.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1297",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк долар 45.14 - 45.19 підростаємо по-троху на початку дня",
+      "excerpt": "",
+      "date": "9 грудня 2026",
+      "dateTS": 1796808693.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1296",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +92,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1295",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1224,84 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1162",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Тим часом міжбанк долар  44.88 - 44.93  продавці експортери капітулювали (((",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795174668.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1161",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Україна отримала майже 8 млрд євро від Європейського Союзу в межах програми Ukraine Facility. Це ...",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795173661.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1160",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Щось мене зачепило 🤪 Що є причиною кризи? Борг США, Трамп, світова війна, нові технології? Ні чор...",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795172406.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1159",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Міжбанк сьогодні відкрився  45.02 - 45.14  В моменті: 45.01 - 45.05 (продавці продають)",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795169392.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1158",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "МІНФІН США ВПЕРШЕ З 2008 РОКУ РОЗМІСТИВ 9-ДЕННІ ВЕКСЕЛІ  19 листопада Казначейство продало 9-денн...",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795166847.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1156",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Річні темпи зростання гривневої готівки у жовтні 2026 найменші за 15 місяців - +9,2%р/р (у вересн...",
-      "excerpt": "",
-      "date": "19 листопада 2026",
-      "dateTS": 1795107512.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1155",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1429,7 +1429,7 @@ const CONTENT = {
       "title": "15 млрд гривень від крипторинку: чи реальні очікування держави від легалізації - Слово і Діло",
       "excerpt": "Згадка у виданні Слово і Діло",
       "date": "26 листопада 2026",
-      "dateTS": 1795685040.0,
+      "dateTS": 1795680000.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGw5X291V18wVEZ1djJDekV2Z1JibFRpM1I1SXo2VjkwUHNwYWdkZ3dQM1ZJQm1jbm5ydldUX0hVbEdvUnQ4dnQ1Q2x1R1dJMXZVTjNLSmlFellqdGRINC1qdXpZQ3pzN2gtWUJtRVNjMTdiMmJrNUx2bkpiTTAycEZjME1OOVlrMXNLQ0RxOXVVYkpFTFNVM3dyNnBJUnhrLWJ2TURtanVidWdNUVJ2RnFFcHgwMFp2c2RXWC1fZVAybmJCd1Nv0gHMAUFVX3lxTE9SMGJ3TElZeVhpSGtJTkhKdG9OMThWczFJWkRxcUZ6ZjRDSkdSVWNVZDJxaUd4cW0xV0dNLVl5MTU2dFZjaGhyM1RHQzZhdnBEdVN5OW9wNGNJUWtXVmpBdXYxWTY4UF8tYzVialVNVExzOWUwN1VnM203N3MwdjBSZ28wbHFxY1FpTjRPVXoxZ0NHbU1WV0x0ZV9Dc2txTE1mREd2djg2Tm1BYjFJcXdITl9MblhPQ3RBd0NOU1BNU1NIdng3LVpiaTNabw?oc=5",
       "external": true,
