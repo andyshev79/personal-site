@@ -1,8 +1,99 @@
-// Автоматично оновлено: 2026-12-09 22:57 UTC
+// Автоматично оновлено: 2026-12-11 00:54 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "⚡️Глава НБУ Андрей Пышный написал заявление об отставке — ZN .UA    Его преемником, вероятно, ста...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796928361.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1312",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ЦИФРА ДНЯ: ВВП України впав в 3кв2026 на 0,8% р/р  Падіння до 2кв2026 сягнуло 0,6%.  Номінальний ...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796921856.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1311",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Цифра дня: Кількість рахунків в банках з залишками більше 5 млн грн (~110К дол) з початку року зр...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796918042.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1310",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "5️⃣6️⃣Рада приняла бюджет Украины на 2027 год  Общие доходы бюджета составят 5,6 трлн грн, расход...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796905724.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1309",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міністр фінансів Марченко на зустрічі з ВБ - до кінця 2026 Украина очікує більше 3,7 млрд дол бюд...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796903240.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1308",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "СТРОКОВІ ДЕПОЗИТИ НАСЕЛЕННЯ: +10% ЗА 10 МІСЯЦІВ, ЛІДЕРИ - ПРИВАТ І ОЩАД  Строкові депозити в укра...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796902243.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1306",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ЗА 10м2026 БАНКИ ВТРАТИЛИ 31% ПРИБУТКІВ.   Чистий прибуток сектору - 91,2 млрд грн проти 131,7 мл...",
+      "excerpt": "",
+      "date": "10 грудня 2026",
+      "dateTS": 1796891529.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1304",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +105,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1303",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1209,97 +1300,6 @@ const CONTENT = {
       "dateTS": 1795277652.0,
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1171",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ГРИВНЯ ЄВРОПЕЙСЬКИЙ ЛІДЕР УКРІПЛЕННЯ. ЧИ НА ДОВГО? (части...",
-      "excerpt": "",
-      "date": "21 листопада 2026",
-      "dateTS": 1795277150.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1168",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ГРИВНЯ ЄВРОПЕЙСЬКИЙ ЛІДЕР УКРІПЛЕННЯ. ЧИ НА ДОВГО? (части...",
-      "excerpt": "",
-      "date": "21 листопада 2026",
-      "dateTS": 1795277150.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1169",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ГРИВНЯ ЄВРОПЕЙСЬКИЙ ЛІДЕР УКРІПЛЕННЯ. ЧИ НА ДОВГО? (части...",
-      "excerpt": "",
-      "date": "21 листопада 2026",
-      "dateTS": 1795277100.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1167",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "А ви знаєте, що гривня на цьому тижні лідер укріплення до долару серед, як мінімум, європейських ...",
-      "excerpt": "",
-      "date": "21 листопада 2026",
-      "dateTS": 1795265995.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1166",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Загальний обсяг транскордонних переказів стейблкоїнів між гаманцями в Україну за 12 місяців (лип2...",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795195007.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1165",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Біткоїн провалив довгострокову підтримку, яку тримав з 2022 року Ціна впала до 58,6К.  Глобальний...",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795191891.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1164",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ХТО В ЖОВТНІ НАЙАКТИВНІШЕ КУПУВАВ ГОТІВКОВУ ВАЛЮТУ  Чиста купівля готівкової валюти населенням у ...",
-      "excerpt": "",
-      "date": "20 листопада 2026",
-      "dateTS": 1795184856.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1162",
       "external": true,
       "featured": false
     }
