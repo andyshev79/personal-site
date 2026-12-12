@@ -1,8 +1,73 @@
-// Автоматично оновлено: 2026-12-11 00:54 UTC
+// Автоматично оновлено: 2026-12-12 01:00 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Поки не почую офіційної заяви, й не від цього балаболу - не повірю. Це по-перше. Й по-друге, ситу...",
+      "excerpt": "",
+      "date": "11 грудня 2026",
+      "dateTS": 1797009110.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1317",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Середня сума онлайн-оплати безпосередньо у Чорну пʼятницю зросла на 41%, до 1600 грн. Дані EasyPa...",
+      "excerpt": "",
+      "date": "11 грудня 2026",
+      "dateTS": 1797005260.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1316",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "💶 Рада ЄС схвалила десятий транш для України в межах Ukraine Facility – близько €3 млрд.",
+      "excerpt": "",
+      "date": "11 грудня 2026",
+      "dateTS": 1796996277.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1315",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк відкрився незначним зростанням після новин про звільнення Пишного 45.30 - 45.34",
+      "excerpt": "",
+      "date": "11 грудня 2026",
+      "dateTS": 1796977994.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1314",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD ми досягли дна? Вчора по результатам дня євро досяг рівня 1,075.   Це була реакция на стат...",
+      "excerpt": "",
+      "date": "11 грудня 2026",
+      "dateTS": 1796977903.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1313",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +79,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1312",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1237,71 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1181",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Хуанг повертається на місце голови NVIDIA...  ... ймовірно завдяки рішенню Шевченківського суду п...",
-      "excerpt": "",
-      "date": "23 листопада 2026",
-      "dateTS": 1795443705.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1180",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Ціни виробників незначне прискорення до вересня  Місячні темпи цін виробників не суттєво вищі за ...",
-      "excerpt": "",
-      "date": "23 листопада 2026",
-      "dateTS": 1795440648.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1179",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Міжбанк  очікуваний відскок долару після обвалу п'ятниці  45.13  - 45.17 (відкриття було на 45,15...",
-      "excerpt": "",
-      "date": "23 листопада 2026",
-      "dateTS": 1795430041.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1178",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "https://youtu.be/WjJfhcJEWpo  00:00 Про що цей огляд 00:34 Гривня лідер Європи, що відбулось на р...",
-      "excerpt": "",
-      "date": "21 листопада 2026",
-      "dateTS": 1795280765.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1177",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ: ГРИВНЯ ЄВРОПЕЙСЬКИЙ ЛІДЕР УКРІПЛЕННЯ. ЧИ НА ДОВГО? (графіки)",
-      "excerpt": "",
-      "date": "21 листопада 2026",
-      "dateTS": 1795277652.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1171",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1377,7 +1377,7 @@ const CONTENT = {
       "title": "Долар по 47 гривень і вище: фінансисти дали прогноз курсу валют на грудень 2026 - Главред",
       "excerpt": "Згадка у виданні Главред",
       "date": "1 грудня 2026",
-      "dateTS": 1796118060.0,
+      "dateTS": 1796112000.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEw3YkQ4TDMyWTU4b0xaTHRIVmF3cTdnaGpzWDg5X3dZbjRXelNBYW1BSEVQSFROaGZUVE1QOV82VzRXWXFnekR4SHNueGV3WFZzOVlzeUFhdEtQYkpBZTM3X2RLbkZlMFZuSjJMRUdsTTJlcjc0ZVdhOHRsaWs3MkwyLUlsZmhsdGZySEFZemRoaFN2ZVlpZjNqdGxjNHdhYms2N05PejFPbUxnM1AyWHVWWdIBuAFBVV95cUxPYzc2ckJwc2ZkV21hTkZCemstMDV4R2JEel9SRVhfNWJRTWVuWHlZRWJYWHlsTXBfRVJqUE9JbWV3SFREWFR2UHNrbi1GUXpkLUNqMW9odXJxQ3paWjhxOFRWMlhyaTVQMWlvbEo5VFcwMF9uRmZyWUJmTk5NLVZrRlNYTFNRYVQyNm5NLVV1eHdjd2ZfTjdBWGNpT0ZRYU5qLU9zdUIyRjFtQTFVVS1ScmwyaS1zMWZ6?oc=5",
       "external": true,
