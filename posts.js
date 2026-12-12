@@ -1,8 +1,86 @@
-// Автоматично оновлено: 2026-12-12 01:00 UTC
+// Автоматично оновлено: 2026-12-12 23:32 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "https://youtu.be/k-LMpMOK_Pw  00:00 Про що це відео 00:53 Результати тижня 7-12 грудня 2026.  03:...",
+      "excerpt": "",
+      "date": "12 грудня 2026",
+      "dateTS": 1797089939.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1326",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ? (ч...",
+      "excerpt": "",
+      "date": "12 грудня 2026",
+      "dateTS": 1797088894.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1322",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ? (ч...",
+      "excerpt": "",
+      "date": "12 грудня 2026",
+      "dateTS": 1797088701.0,
+      "readTime": "3 хв",
+      "url": "https://t.me/shevchyshyn_trends/1321",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ? (ч...",
+      "excerpt": "",
+      "date": "12 грудня 2026",
+      "dateTS": 1797088666.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1320",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ? (ч...",
+      "excerpt": "",
+      "date": "12 грудня 2026",
+      "dateTS": 1797088601.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1319",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ? (ч...",
+      "excerpt": "",
+      "date": "12 грудня 2026",
+      "dateTS": 1797088571.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1318",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +92,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1317",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1222,84 +1300,6 @@ const CONTENT = {
       "dateTS": 1795531401.0,
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1189",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Ціни бензину та дизелю йдуть нижче й нижче. З пікових рівнів вже -7-9 грн відійшли. Існує перспек...",
-      "excerpt": "",
-      "date": "24 листопада 2026",
-      "dateTS": 1795526165.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1188",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "У січні-жовтні 2026 р. обсяг виробництва сільськогосподарської продукції +5,4% порівняно із січне...",
-      "excerpt": "",
-      "date": "24 листопада 2026",
-      "dateTS": 1795522716.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1187",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "🛢Нафта падає. Находження нижче 90 дол, відкриває шлях на 70 дол за бар - й це потенційно дуже сил...",
-      "excerpt": "",
-      "date": "24 листопада 2026",
-      "dateTS": 1795516225.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1186",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Традиційні вимоги МВФ - приведення тарифів до ринкових рівнів.  💡Електрика підвищення з діючих 4,...",
-      "excerpt": "",
-      "date": "24 листопада 2026",
-      "dateTS": 1795511018.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1184",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Долар на міжбанку відновлюється дуже швидко 45.38 - 45.45  Очікувано. Але все це не дає відповіді...",
-      "excerpt": "",
-      "date": "24 листопада 2026",
-      "dateTS": 1795509800.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1183",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "EURUSD падає нижче за 1,09  Падіння цін нафти не стримує євро, й це досить дивно. Корекція нафти ...",
-      "excerpt": "",
-      "date": "23 листопада 2026",
-      "dateTS": 1795449694.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1181",
       "external": true,
       "featured": false
     }
@@ -2611,6 +2611,19 @@ const CONTENT = {
       "source": "youtube",
       "tag": "youtube",
       "tagLabel": "YouTube",
+      "title": "НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ?",
+      "excerpt": "Котирування курсу долару цього тижня не показували значних коливань. Але, саме цікаве було за лаштунками. Бо саме тут бюджетна гривня почала доходити до валютного ринку. \n\nЩе на початку тижня здавалос",
+      "date": "12 грудня 2026",
+      "dateTS": 1797089616.0,
+      "readTime": "відео",
+      "url": "https://www.youtube.com/watch?v=k-LMpMOK_Pw",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "youtube",
+      "tag": "youtube",
+      "tagLabel": "YouTube",
       "title": "ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ",
       "excerpt": "Грудень розпочато. Місяць традиційного припливу гривні до кишень державних підрядників, бізнесу й людей… кому повезе.\n\nНезважаючи на традиційне очікування зростання долара до гривні у грудні, яке сиди",
       "date": "5 грудня 2026",
@@ -2618,7 +2631,7 @@ const CONTENT = {
       "readTime": "відео",
       "url": "https://www.youtube.com/watch?v=K6Y1Wl0e6Pc",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "youtube",
