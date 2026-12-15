@@ -1,8 +1,112 @@
-// Автоматично оновлено: 2026-12-13 23:21 UTC
+// Автоматично оновлено: 2026-12-15 04:16 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Пишной уходить в МВФ. Зеленський",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797268938.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1336",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "СПЕЦІАЛІЗАЦІЯ УКРАЇНСЬКИХ БАНКІВ ПО КРЕДИТУВАННЮ СТАНОМ НА 01.11.2026.  Як розподіляються кредити...",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797266059.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1335",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "КРЕДИТИ БІЗНЕСУ - КОНЦЕНТРАЦІЯ ПО БАНКАМ ТА ЕКОНОМІЧНИМ НАПРЯМКАМ  Загальний портфель станом на 0...",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797265545.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1334",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD впав до 1,074 Ще трохи залишилось... засідання ЄЦБ вже в четвер. Вже пора на розворот до 1,1.",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797264319.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1333",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Будівництво в Україні. Прийняття житла в експлуатацію.  Карта з динамікою показника за 9м2026 від...",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797261673.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1332",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Згідно повідомлення: В указанные периоды будут полностью прекращены огонь артиллерии, удары ракет...",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797255993.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1331",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Ой... вус трапилось? Інші міста також мабуть неготові. Так може 10 лярдів грн знайдемо.  P.S. \"Ты...",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797249575.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1330",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Для ФОПов готовят новые налоговые правила: Кабмин одобрил законопроект об обязательном НДС, — For...",
+      "excerpt": "",
+      "date": "14 грудня 2026",
+      "dateTS": 1797247439.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1329",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -1198,113 +1302,22 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1200",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "У вівторок 24 листопада на міжбанку вперше дефіцит клієнтських операцій впав нижче 100 млн дол (м...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795695676.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1199",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "В Мінагро прогнозують, що до кінця маркетингового року, через скорочення експорту та зростання ви...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795695077.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1197",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Українці продовжують нарощувати купівлю безпоставочного золота, а фізичне срібло скидають  У жовт...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795694678.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1196",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "У ЖОВТНІ 2026 БАНКИ ЗНИЗИЛИ ЗАВЕЗЕННЯ ГОТІВКОВОЇ ВАЛЮТИ   У жовтні банки завезли готівкової валют...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795690432.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1195",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ЛЕГАЛІЗАЦІЯ КРИПТОВАЛЮТ. ДУМКИ  Головна зараз проблема для ринку в тому, що для багатьох просто н...",
-      "excerpt": "",
-      "date": "25 листопада 2026",
-      "dateTS": 1795626088.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1194",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Роздрібні продажі за 10м2026 сповільнились до 7.4%.  Було 9,2% за 5 місяців до 7,4% за 10 місяців...",
-      "excerpt": "",
-      "date": "25 листопада 2026",
-      "dateTS": 1795621569.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1192",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "⚡️Рада приняла закон о легализации и налогообложении рынка криптовалют в Украине  Если Президент ...",
-      "excerpt": "",
-      "date": "25 листопада 2026",
-      "dateTS": 1795599468.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1191",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "БАНКИ ОТРИМАЛИ У ЖОВТНІ НАЙБІЛЬШИЙ ПРИБУТОК З ЛИСТОПАДА 2025  За 10м2026 українські банки знизили...",
-      "excerpt": "",
-      "date": "24 листопада 2026",
-      "dateTS": 1795531401.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1189",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "informator.ua",
+      "title": "НБУ вперше за місяць купив валюту - аналітик дає прогноз курсу гривні - informator.ua",
+      "excerpt": "Згадка у виданні informator.ua",
+      "date": "14 грудня 2026",
+      "dateTS": 1797235905.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0tTTUdPbG5yMWlseG80RzZqTkFaOGYwNm1YX1pRQk1tcXQxbXBqc09SSjVnYlpRRDcwdjVvNks0YlFueVh6dEJFUnBNSTVmbGRNM1VvRVVoVjc3RkYxcVR2X0ZRS2g1bFVVaFVYN0xsa2oyS3E4TjItWFJjbDcwYmxrcEl4THdGY0Q1cFR1Y3I0MFNvV0tHUFVBNA?oc=5",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1329,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWG9ROXk3eGFSODVjQ0VHanBNVUxtMGo3NF95T0NDVXNIckljU1NJSkFVdDJuc0NaZVlqanJuazNtbWxtaDlELWZCaW8yel9SUlp5Vkh5enlicVlGN25nU3J4TmxQWnJGQXBySVJTdnVZZDBiRlVjT0haRkJTWkJKbkFhal9yelo1T1J6UWNuQ3QzVGY0NXY5M1k4WmJha2dxTHZOQXdLQTVEVmVyY1RFQVQ2QTZMelZDT3NaZWl5VEVWSVVpVUtlamV1THJ6UkhXOGdIYkNfUnM5ZVhyQUZEdHdNS05tclpLeDFSeHc1aEvSAfYBQVVfeXFMTTNfVS1EQXhuaGFFRlAtN2pGSUtYMnJIMEdvWVlCUW5xZ1ZzWVlWVHJOSzY2V09BV1pmdklpVG9vTG9NVGZPVkVUSm9QbmlxZ0tVT1o2Y0dYdk43bTZLQnNxcW1zbFI0NjJyNU9RWTZuTWhoZ1pNRHR6azV0em9xdXYwNHdVTlR5OTl5bFdNbm10N1BNMnJPN1NaRXdTQjlDYzJWTXhTYjZ2OVBadnNYWnJUSXdrZmdHTWZQRjVUQ0M3LXVVaEh6M2tEV2piZDZ6SzVjNnh5SHhGYzdzTmU2VUVFWnhnWHZXWDZWbUdzRFRLc3Y3UVVn?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -1523,6 +1536,19 @@ const CONTENT = {
       "dateTS": 1795144928.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTNialZNd3VXbmlkdlZMZHVhRER3Vm9EcktHXzBuVzUzWFZUalZ0ZXZrTV9HVGNkTzItcE12UTlqbnZjdnRpU2tDSE9jQkY4Um5UY1VpMnBobFotQlJLVTNkVHJfdVRaSTJoZDhxdFJHWHBnOUxyWG9ZRlE1VWRxRzAyamxrMkZucnlMUXloV1E5T1l6SDMyYVZaSWo?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Курс валют в Україні: долар готує сюрприз, а євро купувати небезпечно — аналітики здивували прогнозом - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "16 листопада 2026",
+      "dateTS": 1794816000.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdDBiQjhiaG5GbVhfOVlJdm9rYWxHOTVVMXduR3dsVW5xUDhaZkkxMnZoWEhVUUZCS3Z4VXZKZkNGUjVOQ0hJZ0U5azRaMjNrT2NYYkp1bkRUVXRHUnJQZElUblJSaUFEdzFXUWo1UWxrMWQ4R3JxSzB5QVp6Y1ZjNi1oTFkwS2tMX0ppeXdyejJhV3dvMHFtZ210dHM3M2lDUV95LW5YWHkwZXFTdWk4MkVWX0hOVWV6UlU4SGpXTFlsdDI4cVhIU29FaExpaDlFOEd1Z1lrR2LSAd4BQVVfeXFMUEJmdzl0dm82bEhUY1JIRTNDZWRaU1NrLWdTNVduU1RzWi1zSWtKMkhEVEdZdzdRY2pTdnl2VVNITmpBOHBNZ050RGFKRHMza0h3TXFZZmtUZnNhV19Wck9UME4tcGwyOU9RV2J2SXd3QkZldUliM3ZJQ19SLVRnTTJfNnRHdm4zdnpKRlUxMjE3dl9PN3dCSl93NWc0Yzl5YTZvSWE1THBieU0yMXhCUlI0SC1pMGNaYmV5NVg0QUtzZm81MVJ1S2J4dkhBcDFiSzZXN2dURjduZnN1ZWFR?oc=5",
       "external": true,
       "featured": false
     },
@@ -2578,32 +2604,6 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTF9qSzJ1Z094UWFRSXE3VmZCYjNXZkJteGNhSlhIbVRJRFZSdXBXcFk3TXlIU3ZfSUJ5T2R6WThfNjFEQmFTYVQ3bWdIQThxajdTWGhncDJ0ZlFwQTdVNnRmUy1HbW1qbnRUcGJsMm1pQUl2bFRkQnBwaERsT0dFRHl1RUdwU3d1VXgxdlBuUy04U0ZrTFZ5SDZ6ZnYyVjdwcV9kUHBVVmE2QlQ0Vno3SdIBtgFBVV95cUxOYWRBOWtqd2s5SkM3d2w1aWd3ZlJTUkdSblRjZEZCekFtdVNoRC1YeVduaVdQWTNFUk5uT2ZqLVFPb0NDbUxPY0h5OU14ZzhFZDFPNHlxa3VVUE40b29ER1FjSi1qNXhHVnFDSndHMHhsTjBCc1FUSktranh4V2ZGXzI2VDhvS3U1MnpYNElNZDNpRzFwR0Y1YXdQdUwwNXBpMGZlSnVsTEF0OXJNaUdQejRicTFBUQ?oc=5",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "РБК-Україна",
-      "title": "Курс долара 2020: які зміни чекають українців на наступному тижні - РБК-Україна",
-      "excerpt": "Згадка у виданні РБК-Україна",
-      "date": "8 серпня 2026",
-      "dateTS": 1786173845.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGpvaDB4Z2dncDh6RzhLNE85cmthOGNkQWp2LVE1M3NXS3RIZ1BMczgzQlc2cjVCdlRzX1lGczE1ak1GOGN2NGFCVFBBSk5PcnVqSGd1NEwyQUxCRFUybXJncWhjc2N1UTBfWjZXcjBSRXVyVmN6OTh5RFhzZlg0YTh4XzRjeWRVT0ZTdGRSNTBEQl9FSmYtS2NnSHHSAZwBQVVfeXFMUHhqb2gweGdnZ3A4ekc4SzRPOXJrYThjZEFqdi1RNTNzV0t0SGdQTHM4M0JXNnI1QnZUc19ZRnMxNWpNRjhjdjRhQlRQQUpOT3J1akhndTRMMkFMQkRVMm1yZ3FoY3NjdVEwX1o2V3IwUkV1clZjejk4eURYc2ZYNGE4eF80Y3lkVU9GU3RkUjUwREJfRUpmLUtjZ0hx?oc=5",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Радіо ТРЕК",
-      "title": "Долар може різко подорожчати вже у серпні: фінансовий аналітик назвав можливий курс - Радіо ТРЕК",
-      "excerpt": "Згадка у виданні Радіо ТРЕК",
-      "date": "3 серпня 2026",
-      "dateTS": 1785763200.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUduTll4TlFjQjlWQ3Zvdk1vLXhTV3RMbThFNWlTRVoyWm51eEZyaU5BS1NRLWFOY3VlYTAydmhmYnFOYXZKWFdNWHphZzdwaV9UM0EzMDl0c3diMFlWQmFQbGtuOWRsdU1tR0FtQmEtQk43UE5EM1AxWHVFV0hEdlJwME1ZTVBNdTNpckY1VXNjQ0FMTXRWX0N5R1M1dWdOVGY2bDNGMS1hZFMtSHlYRE8zM3VVWDlPakdEZU9kUWIzRmpfSjcw0gHGAUFVX3lxTE84dlZnRHFfYzBSRVZoR3BaWllxSVhsTGF0eEdSXzdYdjk4RGVscGZnSHBfWVl3OHQzOTI0MGFpTkhsb1E4WHN5eDZQZU5FOFBVMlZtNEt0TVY5TjJ2ZHBWSWRqUGdBZ1V0X2FaMFBBUm1wZVo5U2pSXy11ekxRb2ZSQThHcndqZ0tsbnZramw3bmFTdk5RMmF6dXRSTl9ZQUZTOW4xbzRxUXFFU0w2eGdvMVgtQ0V5bXNlZDBYdmMxWXdqVjlkdw?oc=5",
-      "external": true,
-      "featured": true
     }
   ],
   "youtube": [
