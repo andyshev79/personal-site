@@ -1,8 +1,73 @@
-// Автоматично оновлено: 2026-12-15 04:16 UTC
+// Автоматично оновлено: 2026-12-16 03:21 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Мінфін 15.12.26 розмістив військові ОВДП з мінімальною в цьому році доходністю 14,92%.  Це найбіл...",
+      "excerpt": "",
+      "date": "15 грудня 2026",
+      "dateTS": 1797352961.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1341",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ТЕМПИ ЗРОСТАННЯ СТРОКОВИХ ДЕПОЗИТІВ ФІЗОСІБ СТРІМКО СКОРОЧУЮЮТЬСЯ   Приріст строкових депозитів ф...",
+      "excerpt": "",
+      "date": "15 грудня 2026",
+      "dateTS": 1797351048.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1340",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ЦИФРА ДНЯ: Українці та фізособи нерезиденти у листопаді 2026 набрали історично рекордні об'єми чи...",
+      "excerpt": "",
+      "date": "15 грудня 2026",
+      "dateTS": 1797350365.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1339",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Україна отримала від Світового банку $700 млн за програмою RISE: $655 млн позики МБРР під гаранті...",
+      "excerpt": "",
+      "date": "15 грудня 2026",
+      "dateTS": 1797338136.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1338",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк відкриття по долару 45.37 - 45.41",
+      "excerpt": "",
+      "date": "15 грудня 2026",
+      "dateTS": 1797325233.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1337",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +79,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1336",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1235,71 +1300,6 @@ const CONTENT = {
       "dateTS": 1795783909.0,
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1208",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Зараз буде серія публікацій про Капітальні інвестиції України, статистику по яким за 9м2026 опубл...",
-      "excerpt": "",
-      "date": "27 листопада 2026",
-      "dateTS": 1795783247.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1207",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ЄЦБ оголосив ім'я наступного голови  Пабло Ернандес де Кос змінить Крістін Лагард, яка залишить с...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795705848.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1203",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ПАЛИВО БІЗНЕСУ: ДИЗЕЛЮ БІЛЬШЕ, ГАЗУ ТА ВУГІЛЛЯ МЕНШЕ  Використання палива, згідно даним Держстату...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795704731.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1202",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ПАЛИВО БІЗНЕСУ: ДИЗЕЛЮ БІЛЬШЕ, ГАЗУ ТА ВУГІЛЛЯ МЕНШЕ  Держстат нарешті надав дані по використанню...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795703069.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1201",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Україна отримала від Світового банку та під гарантії уряду Японії 450 млн доларів за двома програ...",
-      "excerpt": "",
-      "date": "26 листопада 2026",
-      "dateTS": 1795701141.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1200",
       "external": true,
       "featured": false
     }
