@@ -1,8 +1,73 @@
-// Автоматично оновлено: 2026-12-16 03:21 UTC
+// Автоматично оновлено: 2026-12-16 18:33 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Теплова карта динаміки агрегатів М0 та М3.",
+      "excerpt": "",
+      "date": "16 грудня 2026",
+      "dateTS": 1797442402.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1346",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Що буде якщо НБУ проведе контрольовану девальвацію, й гривнева ліквідність, накопичена в банківсь...",
+      "excerpt": "",
+      "date": "16 грудня 2026",
+      "dateTS": 1797442345.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1345",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Залишки Уряду в НБУ на кінець листопада 2026 досягли рекордних рівнів - 808,6 млрд грн (в гривні ...",
+      "excerpt": "",
+      "date": "16 грудня 2026",
+      "dateTS": 1797436915.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1344",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Binance готовится запустить украинскую криптобиржу  Криптовалютная биржа Binance планирует получи...",
+      "excerpt": "",
+      "date": "16 грудня 2026",
+      "dateTS": 1797435061.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1343",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD занурився нижче 1,07 але, намагається утримуватися.  EURUSD досяг найнижчого рівня з лютог...",
+      "excerpt": "",
+      "date": "16 грудня 2026",
+      "dateTS": 1797431560.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1342",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +79,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1341",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1237,71 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1214",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "КАПІТАЛЬНІ ІНВЕСТИЦІЇ. ХТО У ЩО ВКЛАДАЄ Й ЯКІ РИЗИКИ  Тренди й ризики капітальних інвестицій які ...",
-      "excerpt": "",
-      "date": "27 листопада 2026",
-      "dateTS": 1795788876.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1213",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "КАПІТАЛЬНІ ІНВЕСТИЦІЇ. ХТО ПЛАТИТЬ ТА ЗВІДКИ ГРОШІ  9М2026 ▪️ Власні кошти бізнесу (частка 73,5% ...",
-      "excerpt": "",
-      "date": "27 листопада 2026",
-      "dateTS": 1795787554.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1211",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "КАПІНВЕСТИЦІЇ. ЯКІ ГАЛУЗІ НАРОЩУЮТЬ ВКЛАДЕННЯ  ▪️ Промисловість: ₴201,8 млрд (+13,2%) | $4,57 млр...",
-      "excerpt": "",
-      "date": "27 листопада 2026",
-      "dateTS": 1795786412.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1210",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "КАПІНВЕСТИЦІЇ ЗА 9М2026. У ЩО ВКЛАДАЮТЬ: ОБЛАДНАННЯ, СПОРУДИ, ЖИТЛО  ▪️ Машини та обладнання: ₴17...",
-      "excerpt": "",
-      "date": "27 листопада 2026",
-      "dateTS": 1795785218.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1209",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "КАПІНВЕСТИЦІЇ РОСТУТЬ, КОЛИ ЕКОНОМІКА ПАДАЄ  9 місяців 2026, пер/пер ▪️Гривня: ₴511,0 млрд, +13,1...",
-      "excerpt": "",
-      "date": "27 листопада 2026",
-      "dateTS": 1795783909.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1208",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1510,6 +1510,19 @@ const CONTENT = {
       "dateTS": 1795420800.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YeXEtMXU0dmx1Y3NhNURPQXB1VlBpOTZWVFp4WE1tV0F1ZTZBNjBLZGtnc2EweTU3QjlFaWpibkFaMXRBYzktVE9jalU2cGVaQ09rQlhVTGhzRWhSajd0b3VoZFU4SVFJZU1LckZRQXktU0thYzdF?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Мінфін",
+      "title": "Гривня стала лідером зміцнення до долара серед європейських валют: експерт пояснив, чи довго триватиме цей тренд - Мінфін",
+      "excerpt": "Згадка у виданні Мінфін",
+      "date": "22 листопада 2026",
+      "dateTS": 1795334400.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1odk10Yjl5OGpmLW9EaEhCRWtUU0xSaFRjNUsxSFRUbVRFV2JsbXBzSzFwZXBoc0RoYWtlVGZSSlhBR01jQ1pxTDdWc3NrZm5HOWVvQnpYMHhaQdIBX0FVX3lxTE43NVdab2dKZ0REdVhwZTNIX3A3ZXR4TWFDdmNVWnVBOUtUZ1VONlAtQmtSZVFRU1E4NjdjOEhxSS1XZERiSzVoS3BHd0VVSmsxUnoyRkhLYmZvd2JrTmQ0?oc=5",
       "external": true,
       "featured": false
     },
@@ -2589,19 +2602,6 @@ const CONTENT = {
       "dateTS": 1786985786.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjlHd1BsTlRRcXA4R0lzZHU5UGFsQzFjOElGdzcwODZCVFY5M25CeVoyeVYtUFU4aFpLUkdZUE9zU1J4R3BPaVVUN0VxaWxMMndrZUVLd1pzNUhnejFBMkpOQ1V1YkFyX2dod0FCV0U4QWMyNWE1UEx1eU8ya0d5U3lRVXJRY3AzbVhEbVZqOENGMGtUanRWWE00RXA4aWk0WHFPbGdITzk2bmJzNEl4QVVnN2lZam5MV3Fvb2pkU3lPYjRDTnd6MUNGSVbSAcwBQVVfeXFMTVY5R3dQbE5UUXFwOEdJc2R1OVBhbEMxYzhJRnc3MDg2QlRWOTNuQnlaMnlWLVBVOGhaS1JHWVBPc1NSeEdwT2lVVDdFcWlsTDJ3a2VFS3daczVIZ3oxQTJKTkNVdWJBcl9naHdBQldFOEFjMjVhNVBMdXlPMmtHeVN5UVVyUWNwM21YRG1WajhDRjBrVGp0VlhNNEVwOGlpNFhxT2xnSE85Nm5iczRJeEFVZzdpWWpuTFdxb29qZFN5T2I0Q053ejFDRklW?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Долар може різко злетіти вгору: експерт назвав терміни та новий курс - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "17 серпня 2026",
-      "dateTS": 1786950000.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTF9qSzJ1Z094UWFRSXE3VmZCYjNXZkJteGNhSlhIbVRJRFZSdXBXcFk3TXlIU3ZfSUJ5T2R6WThfNjFEQmFTYVQ3bWdIQThxajdTWGhncDJ0ZlFwQTdVNnRmUy1HbW1qbnRUcGJsMm1pQUl2bFRkQnBwaERsT0dFRHl1RUdwU3d1VXgxdlBuUy04U0ZrTFZ5SDZ6ZnYyVjdwcV9kUHBVVmE2QlQ0Vno3SdIBtgFBVV95cUxOYWRBOWtqd2s5SkM3d2w1aWd3ZlJTUkdSblRjZEZCekFtdVNoRC1YeVduaVdQWTNFUk5uT2ZqLVFPb0NDbUxPY0h5OU14ZzhFZDFPNHlxa3VVUE40b29ER1FjSi1qNXhHVnFDSndHMHhsTjBCc1FUSktranh4V2ZGXzI2VDhvS3U1MnpYNElNZDNpRzFwR0Y1YXdQdUwwNXBpMGZlSnVsTEF0OXJNaUdQejRicTFBUQ?oc=5",
       "external": true,
       "featured": false
     }
