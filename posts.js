@@ -1,8 +1,47 @@
-// Автоматично оновлено: 2026-12-17 14:46 UTC
+// Автоматично оновлено: 2026-12-18 14:32 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Можливими цілями ударів можуть стати банки. Ні-чо-рта во-но не впли-не!  Адміністративні функції ...",
+      "excerpt": "",
+      "date": "18 грудня 2026",
+      "dateTS": 1797602915.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1363",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "​​❗️Офіційно.  Національний банк забезпечить безперервність управління та послідовність своєї пол...",
+      "excerpt": "",
+      "date": "17 грудня 2026",
+      "dateTS": 1797534455.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1362",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "За даними співрозмовників Bloomberg, щонайменше ще один заступник голови НБУ - Олексій Шабан - те...",
+      "excerpt": "",
+      "date": "17 грудня 2026",
+      "dateTS": 1797524834.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1361",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +53,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1360",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1263,48 +1302,48 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1236",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Жахлива статистика, яка відображає наслідки ударів по бізнесу.    За підсумками січня–вересня 202...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796048455.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1235",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Середня заробітна плата у жовтні 2026  33'502 грн (+24,5% р/р, +1,1% м/м).   В доларовому еквівал...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796046898.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1233",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "https://youtu.be/DbJ56AWMZWQ 00:00 Про що цей огляд 00:45 Результати листопада 2026, рекорди міся...",
-      "excerpt": "",
-      "date": "29 листопада 2026",
-      "dateTS": 1795940270.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1228",
-      "external": true,
-      "featured": true
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "FaceNews.ua",
+      "title": "Finance.ua: аналітик радить купувати валюту потроху, без паніки - FaceNews.ua",
+      "excerpt": "Згадка у виданні FaceNews.ua",
+      "date": "18 грудня 2026",
+      "dateTS": 1797601720.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YYWtuU2hxRFJLYW4tRFRvbmNjcTFMTmxZXy1KRGNkdk02VW9iRC1udG5QNzRzVDNTUjJpa1I3WS14UUhDWTZLT3g5SXJucWthdGlr0gFeQVVfeXFMTTNkTzRlNUFxRmhScm1QRWZFVmxqU1BmR2MtNU1OSjhHSjd1RElJN1JFZWJ1YWpwTUdUakEtTjdSQ3FtMUtUUC1fS3ZCWVhmaVdFVHVYMUh3SnVzcWVaQQ?oc=5",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Фінанси 24",
+      "title": "Куди вкласти гроші у 2027 році: що вигідніше – долар, депозит чи військові облігації - Фінанси 24",
+      "excerpt": "Згадка у виданні Фінанси 24",
+      "date": "18 грудня 2026",
+      "dateTS": 1797570000.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUIzTGVSbWw5aUhsbWJzMG1ZNVBZREI5Qm8zRlNJNVFBamw1VWJmOU1BVW5lTV96M0gxUDJRRlpKcDh4UTVrR2Q2Z3dVUlBOU1pZcllRNFlOWWFjRzRXdlhnTUY3cDNrU18tRUtMdFB6TGN4Q2QxWVVjWl9ZZi1XX1JGcWRQWjUtRmxnbWpxRdIBlAFBVV95cUxNWklTaEpGby16UHU0Um1pVE9LTGpBaUo0b2hnTDBzYU1aWU1iM0Zra0ViekVXSTd3TW01LTJ1anJiQm44WDhKQzllQmk5OFR3OUh6YWw4Y0dWbVpQYmF1a1ZKS01DTnF3UDBKVlVObmNFRGZIRTM5V3FPNXo2VUN2SHdvMTljNXd4TmNYaktEVEFYZjk4?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Долар готує \"сюрприз\": економісти розкрили, на чому можна швидко заробити - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "17 грудня 2026",
+      "dateTS": 1797480000.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2pLS3p2TnJ1SHBHODhBeVgyUGlWS2hjcWRJc2MzWE05R0w2Umt0M2ZiODVJN0hzVGlNdGNBVkhLZ0RHaVUxdU1sVG1tT1FXOFh0YTA5TDVYS2s3R0prb2VUc1dGVENiNkVwNDh6YjBNR2xhWV8zc2ZOSzBpek5uY3plbC1xd09aUzhrNW93UDBIUF9pZ0hFOEE1bFFMdU9oNXVEeEhDRlJOS2gzS1VITdIBtgFBVV95cUxQRWROVFFGc1FLd1NqZTdBLVluMEpCNWRpZk5LSjFYb1VWV0s5SDd1UW9QLXVmY2hhaGdNMy05ZnhCZDM2aWNoZjY0RGVMY1ZoUEN3VVJGdGpCZGRWN3BkSU5MZDQza2prM3MwWWxwRTRGM28tSWJTQ2l4ejRQMF9MaG9rSF9ZRmx5LWtMTGJxQjNmaHZ2eTJFcHVCYzlseFN1dXFIbG56LUtxdC02SkRfNGhoR01zZw?oc=5",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1355,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0tTTUdPbG5yMWlseG80RzZqTkFaOGYwNm1YX1pRQk1tcXQxbXBqc09SSjVnYlpRRDcwdjVvNks0YlFueVh6dEJFUnBNSTVmbGRNM1VvRVVoVjc3RkYxcVR2X0ZRS2g1bFVVaFVYN0xsa2oyS3E4TjItWFJjbDcwYmxrcEl4THdGY0Q1cFR1Y3I0MFNvV0tHUFVBNA?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -2563,45 +2602,6 @@ const CONTENT = {
       "dateTS": 1787911440.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVd4T1VMbGlsUXFFaTJwZk9VcnRmQzU0RGlyTTNqU2hIU1I1RUJROEIxd2tOcTFmUnFna2hWTFN3VXEwRkJzb3ByNkZUODQ3Umo2dnV6TjlzWDlpMEhzZVZhNEdPbkNDYl9KcGFLczRrY3UtakpQZllCNFJTb0tEQzdyY1h0MUNIeU9mNGVUWnVnQdIBlwFBVV95cUxQbWVIVHNkcGJHanRYeXRiLVpvNVh1eUpxSVhNTzNsUDRQY2xiMWNSWnB1bFI1c1E3eFd0eGFxUzNMeXpOblFJUG5PZk1QR1lVSkZmbnNiOXJKR0NIUWVyd21BLTFLMUUtdTI2cnJuZ05oUE1BSUh4Y0ZTeFdwaDV5bHZyR0hJa3pjaTlrclVEV0xZNFBTa1Aw?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Долар може різко злетіти вгору: експерт назвав терміни та новий курс - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "17 серпня 2026",
-      "dateTS": 1786999259.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYWRBOWtqd2s5SkM3d2w1aWd3ZlJTUkdSblRjZEZCekFtdVNoRC1YeVduaVdQWTNFUk5uT2ZqLVFPb0NDbUxPY0h5OU14ZzhFZDFPNHlxa3VVUE40b29ER1FjSi1qNXhHVnFDSndHMHhsTjBCc1FUSktranh4V2ZGXzI2VDhvS3U1MnpYNElNZDNpRzFwR0Y1YXdQdUwwNXBpMGZlSnVsTEF0OXJNaUdQejRicTFBUdIBtgFBVV95cUxOYWRBOWtqd2s5SkM3d2w1aWd3ZlJTUkdSblRjZEZCekFtdVNoRC1YeVduaVdQWTNFUk5uT2ZqLVFPb0NDbUxPY0h5OU14ZzhFZDFPNHlxa3VVUE40b29ER1FjSi1qNXhHVnFDSndHMHhsTjBCc1FUSktranh4V2ZGXzI2VDhvS3U1MnpYNElNZDNpRzFwR0Y1YXdQdUwwNXBpMGZlSnVsTEF0OXJNaUdQejRicTFBUQ?oc=5",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "ТСН",
-      "title": "Гривня може стрімко знецінитися: експерти ошелешили прогнозом про курс валют в Україні - ТСН",
-      "excerpt": "Згадка у виданні ТСН",
-      "date": "17 серпня 2026",
-      "dateTS": 1786985786.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjVLeEJDZ1NUSkJBcl8tQTdIc0pBNlJIa1VYVWJSWFc1cW9oT29PMzFXQjVrQl9BNkltbGxNWGFnRTNySnlqQzAzcWlxcHE2LVl2a3A2Y0MtS2g5MTNCN09ON2tZdk9KMWY1QVp5TnJYb3JyRUtkTVpNaERsVFIwUjNrSWRuekR5eGNHcmljcVNUZ3U5bU9QemFRM1oyMDFYTmZLNHU3UVA0aTZpV1JuU0wtaEhXNlpoUGNNZzdTWEpNZFJJLTlr0gHMAUFVX3lxTE1WOUd3UGxOVFFxcDhHSXNkdTlQYWxDMWM4SUZ3NzA4NkJUVjkzbkJ5WjJ5Vi1QVThoWktSR1lQT3NTUnhHcE9pVVQ3RXFpbEwyd2tlRUt3WnM1SGd6MUEySk5DVXViQXJfZ2h3QUJXRThBYzI1YTVQTHV5TzJrR3lTeVFVclFjcDNtWERtVmo4Q0Ywa1RqdFZYTTRFcDhpaTRYcU9sZ0hPOTZuYnM0SXhBVWc3aVlqbkxXcW9vamRTeU9iNENOd3oxQ0ZJVg?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "ТСН",
-      "title": "Гривня може стрімко знецінитись: експерти ошелешили прогнозом про курс валют в Україні - ТСН",
-      "excerpt": "Згадка у виданні ТСН",
-      "date": "17 серпня 2026",
-      "dateTS": 1786985786.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjlHd1BsTlRRcXA4R0lzZHU5UGFsQzFjOElGdzcwODZCVFY5M25CeVoyeVYtUFU4aFpLUkdZUE9zU1J4R3BPaVVUN0VxaWxMMndrZUVLd1pzNUhnejFBMkpOQ1V1YkFyX2dod0FCV0U4QWMyNWE1UEx1eU8ya0d5U3lRVXJRY3AzbVhEbVZqOENGMGtUanRWWE00RXA4aWk0WHFPbGdITzk2bmJzNEl4QVVnN2lZam5MV3Fvb2pkU3lPYjRDTnd6MUNGSVbSAcwBQVVfeXFMTVY5R3dQbE5UUXFwOEdJc2R1OVBhbEMxYzhJRnc3MDg2QlRWOTNuQnlaMnlWLVBVOGhaS1JHWVBPc1NSeEdwT2lVVDdFcWlsTDJ3a2VFS3daczVIZ3oxQTJKTkNVdWJBcl9naHdBQldFOEFjMjVhNVBMdXlPMmtHeVN5UVVyUWNwM21YRG1WajhDRjBrVGp0VlhNNEVwOGlpNFhxT2xnSE85Nm5iczRJeEFVZzdpWWpuTFdxb29qZFN5T2I0Q053ejFDRklW?oc=5",
       "external": true,
       "featured": false
     }
