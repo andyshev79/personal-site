@@ -1,8 +1,86 @@
-// Автоматично оновлено: 2026-12-19 13:44 UTC
+// Автоматично оновлено: 2026-12-20 13:57 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ВАЛЮТНИЙ РИНОК УКРАЇНИ: ЧИ ПІДЕ ДОЛАР ЗА 50? ПРОГНОЗ НА 2027 РІК. (частина 5 - графіки та візували)",
+      "excerpt": "",
+      "date": "20 грудня 2026",
+      "dateTS": 1797760202.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1369",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ВАЛЮТНИЙ РИНОК УКРАЇНИ: ЧИ ПІДЕ ДОЛАР ЗА 50? ПРОГНОЗ НА 2027 РІК. (частина 4 - мій базовий прогно...",
+      "excerpt": "",
+      "date": "20 грудня 2026",
+      "dateTS": 1797760062.0,
+      "readTime": "3 хв",
+      "url": "https://t.me/shevchyshyn_trends/1368",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ВАЛЮТНИЙ РИНОК УКРАЇНИ: ЧИ ПІДЕ ДОЛАР ЗА 50? ПРОГНОЗ НА 2027 РІК. (частина 3 - все залежить від ф...",
+      "excerpt": "",
+      "date": "20 грудня 2026",
+      "dateTS": 1797759987.0,
+      "readTime": "3 хв",
+      "url": "https://t.me/shevchyshyn_trends/1367",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ВАЛЮТНИЙ РИНОК УКРАЇНИ: ЧИ ПІДЕ ДОЛАР ЗА 50? ПРОГНОЗ НА 2027 РІК. (частина 2 - про що кажуть моде...",
+      "excerpt": "",
+      "date": "20 грудня 2026",
+      "dateTS": 1797759955.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1366",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ВАЛЮТНИЙ РИНОК УКРАЇНИ: ЧИ ПІДЕ ДОЛАР ЗА 50? ПРОГНОЗ НА 2027 РІК. (частина 1 - результати року)  ...",
+      "excerpt": "",
+      "date": "20 грудня 2026",
+      "dateTS": 1797759929.0,
+      "readTime": "2 хв",
+      "url": "https://t.me/shevchyshyn_trends/1365",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Це фінальний відео-огляд валютного ринку України в цьому році. Відновити випуски планую у другій ...",
+      "excerpt": "",
+      "date": "20 грудня 2026",
+      "dateTS": 1797759769.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1364",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +92,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1363",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1222,84 +1300,6 @@ const CONTENT = {
       "dateTS": 1796134370.0,
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1244",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "💵Сальдо зовнішньої торгівлі України товарами та послугами - абсолютний антирекорд - дефіцит у жов...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796061454.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1243",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Платіжний баланс України зведений у жовтні з профіцитом 2,5 млрд дол.  За 10 місяців 2026 накопич...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796061084.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1242",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Приватні перекази у жовтні 2026 незмінні відносно вересня на рівні 595 млн дол.   За 10м2026 прив...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796059422.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1241",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ШІ ПОРТФЕЛЬ АКЦІЙ (результат листопада, портфель на грудень 2026).  Продовжую публічно публікуват...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796058427.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1240",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Падіння прибутків українського бізнесу 3 квартали поспіль В діаграмах з динамікою, червоним визна...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796052988.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1237",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ФІНРЕЗУЛЬТАТ БІЗНЕСУ В 3 КВАРТАЛІ: ТЕРОР ПРОТИ БІЗНЕСУ ТА ЛОГІСТИКИ ВЖЕ В ЦИФРАХ  За 9 місяців пр...",
-      "excerpt": "",
-      "date": "30 листопада 2026",
-      "dateTS": 1796052354.0,
-      "readTime": "3 хв",
-      "url": "https://t.me/shevchyshyn_trends/1236",
       "external": true,
       "featured": false
     }
@@ -2611,6 +2611,19 @@ const CONTENT = {
       "source": "youtube",
       "tag": "youtube",
       "tagLabel": "YouTube",
+      "title": "ЧИ ПІДЕ ДОЛАР ЗА 50? ПРОГНОЗ НА 2027 РІК",
+      "excerpt": "Офіційний долар з початку року подорожчав на 6,7%, готівковий на 7,2%. Євро взагалі в мінусі: офіційний мінус 2,8%, готівковий мінус 2,1%, і це нижня межа дворічного діапазону. Бівалютна корзина — плю",
+      "date": "19 грудня 2026",
+      "dateTS": 1797716509.0,
+      "readTime": "відео",
+      "url": "https://www.youtube.com/watch?v=yoeSeMbC76c",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "youtube",
+      "tag": "youtube",
+      "tagLabel": "YouTube",
       "title": "НБУ ВПЕРШЕ ЗА МІСЯЦЬ КУПУЄ ДОЛАР. ДЕ ТЕПЕР ДНО КУРСУ?",
       "excerpt": "Котирування курсу долару цього тижня не показували значних коливань. Але, саме цікаве було за лаштунками. Бо саме тут бюджетна гривня почала доходити до валютного ринку. \n\nЩе на початку тижня здавалос",
       "date": "12 грудня 2026",
@@ -2618,7 +2631,7 @@ const CONTENT = {
       "readTime": "відео",
       "url": "https://www.youtube.com/watch?v=k-LMpMOK_Pw",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "youtube",
