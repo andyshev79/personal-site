@@ -1,8 +1,47 @@
-// Автоматично оновлено: 2026-12-20 13:57 UTC
+// Автоматично оновлено: 2026-12-21 17:25 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ЯК ВПЛИНЕ НА ІНФЛЯЦІЮ БЕЗОПЛАТНИЙ ПРОЇЗД Й ПАДІННЯ ЦІНИ ПАЛИВА  Безоплатний проїзд у комунальному...",
+      "excerpt": "",
+      "date": "21 грудня 2026",
+      "dateTS": 1797849091.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1376",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Оскільки Дмитра Олійника можна віднести до команди Андрія Пишного, навряд чи політика й підходи Н...",
+      "excerpt": "",
+      "date": "21 грудня 2026",
+      "dateTS": 1797846642.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1375",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Рада Національного банку планує призначити новим першим заступником голови правління НБУ Дмитра О...",
+      "excerpt": "",
+      "date": "21 грудня 2026",
+      "dateTS": 1797846145.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1374",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +53,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1369",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1263,48 +1302,48 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1247",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Президент Володимир Зеленський оголосив про запровадження безкоштовного проїзду в комунальному тр...",
-      "excerpt": "",
-      "date": "1 грудня 2026",
-      "dateTS": 1796140235.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1246",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "EURUSD обновило в черговий раз мінімум й дивиться на позначку 1,07.  Головний драйвер рішення Цен...",
-      "excerpt": "",
-      "date": "1 грудня 2026",
-      "dateTS": 1796138054.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1245",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Українці дедалі гірше оцінюють стан економіки країни; майже три чверті вважають свої доходи недос...",
-      "excerpt": "",
-      "date": "1 грудня 2026",
-      "dateTS": 1796134370.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1244",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Долар може побити новий рекорд: аналітик назвав курс на 2027 рік - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "21 грудня 2026",
+      "dateTS": 1797857039.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmZhVkhUU2dDdnZrN0h1RmlBODF0VE9nTnQzV0FmSXJ1MV9vdTNpaUhGR2FNMmxYc3d0U19xUnIxbFZfd0dxcmctaWJraW0yVURRRzUyX0J3bkFTU0JGSW1Fb1dERUNWb0ZoTHF0SXNvbnZhZDgtMWVFRFZNYTVGZV9hYmdxY3pqcWFXNkxSWW5yTHFmcERYNHZMTDdOaGvSAaQBQVVfeXFMT2szeUt4RFVVLXVxV042Q2UxY0Y3bnlPUWwzS2ZrcUpkMTBvZ2JnN0ZqZGpkWlgtWXlzR3ZZM1RJNGtmd0dxRkNNT0JPYVZSQWdBVDg3QXh5ZXdRX1VBTHZaMHFPMHVvSnBIVDg1aXJ2MGVUQVFKN1E1WHRzdzlrYlBGZzE5U1luRmw4S2t3SjM3TlhVaFZjRm1USy1ocU5nRGFSS2U?oc=5",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ZNAJ.ORG",
+      "title": "Долар може подорожчати до 51 гривні у 2027 році - ZNAJ.ORG",
+      "excerpt": "Згадка у виданні ZNAJ.ORG",
+      "date": "21 грудня 2026",
+      "dateTS": 1797851890.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FV256WEdIUnF5elJ3eHkxN3RqeUFQOGpPNncwOVl6dHZjMnhtUVU5RlNKOXVPclVET3ZTNXpwQkZoblhqbmxTM3h4ZHZrblJfdGQ3MWVKQ2pmZTRMYmV5TnVjbGdBZmt0SkNvaWVzZFRTTkdfOWVLUjlB?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "https://omega.lviv.ua/",
+      "title": "Долар може подорожчати до 51 гривні у 2027 році - https://omega.lviv.ua/",
+      "excerpt": "Згадка у виданні https://omega.lviv.ua/",
+      "date": "21 грудня 2026",
+      "dateTS": 1797851886.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHYzNDZFMlF4QWQtMW91SVprR2FOcG1xODduWjZOVXRqSkx5M0tUWXhsU25KN2tYbDMxNGY2NFA1clhMM3QxZllsUUJfYkY2cHh1NTZMZkhtdTllYkg5UnVXc2ZoUUhuNnRTNFNnbnE4MUdkUFg3M2RCNnJ4enZJLQ?oc=5",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "news",
       "tag": "news",
@@ -2563,45 +2602,6 @@ const CONTENT = {
       "dateTS": 1788246000.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONjREZE1RR2pDXzREX2lfcURRUWhWVFJZLWNpZHJuXzBuWXlUY1ZpVTR3VDlVTkgtYXFndFd1LW1IM1Z6VVJyVm05N2ZmQTZQa05QbEdCTzhtRzVvSHphTUxySTlEZTB3aFQ0MlRpaUxPQjFXTmhQRGFlcllIbWQ3SXpCSVI0UTVYRHJwRFk3TVh6WTFvMmZ5VFVWZW1rdnVFMldxTTZnY21sRGtNUG1xRGZ3UWJrU0V2R1RDNXVsTER1Z1ktQlVmeWlB0gHPAUFVX3lxTE1xNU9rNG5mZkt3Vk1TeWRhRDVIYTkxazB4MHBKdmtDRnFnSGpTMF9kN3ZJQWszZzlobl9Nc1d4ZzA3eHZjMVB4aXJLUzZqYk56V1JhSExYSVJ5MUVablhnUmN0Wnp3OTdETk0xbnd2eVlxZDY2cUp5RkRYWDhXMERUeTFiWUZwRGY4QXBEWFd1d21kamRFbnZKSmlPZFBVMHF4X1ZoQ3ZoOEpUUDlKVURVN0FqWkdkQl9NMGtCREMtRFlBZ2VldV9aandqSzJTUQ?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "my.ua",
-      "title": "Курс долара у вересні: експерт розповів, чи очікувати рекордного подорожчання - my.ua",
-      "excerpt": "Згадка у виданні my.ua",
-      "date": "31 серпня 2026",
-      "dateTS": 1788172963.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHpRa09Pb1ZOTWEzeXZ4M0xyTENsMjhZa3BRcE5SWkJWRkVDWkdIRG9za3g5RUZEd1lHUjBRUjFwd01zQUVyOVJLQ3JHNzlmcFgzT0FFWGRoRDUyaGEtalRWbmRPdHVHb200QWdxTkZBSFlOTzdyM0N0SjhqSFZ2X0N6OTNuY2FtWDlVVmJ1a215V0QweVRJb1RVQXJaWlhnTWVFeE5DN2FkV2kzT0d2UUxTVHZ4YmhhdWfSAb8BQVVfeXFMTWNnWU5vZm1YdDFScDN2RmdsSXhiRkdwTF9Hcm5KRVUtcUFLNXFrOVFTdmF1X2pVekdaSkdSV2JWQkY5eDVMOEZ5VlpSWC1KcDYzR2g0RkE1ZVFoSHBxS0ZhYWdUWDRTc3lFX3FlNkc2M1ZTLVFocDYwLThtS0FmVExncG5SWDBzT3ZENm5XcThkMzBVbTlaMm54c3ZTbUlDNXNndkJ6Rk45bkljOHlvOGxIQ3o5emNOVF9yNVFOTXM?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "my.ua",
-      "title": "Мільйони доларів щодня: скільки коштує Києву одна доба суцільних повітряних тривог - my.ua",
-      "excerpt": "Згадка у виданні my.ua",
-      "date": "28 серпня 2026",
-      "dateTS": 1787911567.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVk1ZT2FZZ2ZqZEs5bDhSUDZDOUZZU3hvMzNUX3pwbWE3N0lrdU11MmkwTWdnYk5UcEJRRDFRQ296ZVpRUVA2VDBKYzJHVm9wS2thTjRmVjh3WVg1YlNnWmxjQVlmVEFxREF2SjlTTGpaazhMY09lUWtvZzcwaU5PU1pxWTlNWjBHa3ZzZDA0TmZXcjZzMm9ycHJNNzhTMmZoRnBZYkItd2tvOGt4bmVlWXVVTF85eUMzQlo2U3dSWUhZLVE4bGfSAcsBQVVfeXFMTkhZbjZCcFhrdUU5TXExWFVMT1VHVndZaDgyOXFvU1FhaHdGb2RuQ3c3ZGdYNVRFYzJJeXZPME9yYjJiYmt3VTRPYWx3Vmh3QVhtdGo0V3d6ODFFd1RfNUdZeDR3NFdTOUZlaUkxcTA2dDI0bGlhR2xfYUozZ1RnNERIUHdjWnlTeWR2ZFVMTXVQX0xwYl9kYjFXeWowWTVaUFIyejFWMTdia09weW5qNUZnSXdFM0dwZDdYMUJxd0xDODdfYm0wTXI0VVE?oc=5",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "24 Канал",
-      "title": "Мільйони доларів щодня: скільки коштує Києву одна доба суцільних повітряних тривог - 24 Канал",
-      "excerpt": "Згадка у виданні 24 Канал",
-      "date": "28 серпня 2026",
-      "dateTS": 1787911440.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVd4T1VMbGlsUXFFaTJwZk9VcnRmQzU0RGlyTTNqU2hIU1I1RUJROEIxd2tOcTFmUnFna2hWTFN3VXEwRkJzb3ByNkZUODQ3Umo2dnV6TjlzWDlpMEhzZVZhNEdPbkNDYl9KcGFLczRrY3UtakpQZllCNFJTb0tEQzdyY1h0MUNIeU9mNGVUWnVnQdIBlwFBVV95cUxQbWVIVHNkcGJHanRYeXRiLVpvNVh1eUpxSVhNTzNsUDRQY2xiMWNSWnB1bFI1c1E3eFd0eGFxUzNMeXpOblFJUG5PZk1QR1lVSkZmbnNiOXJKR0NIUWVyd21BLTFLMUUtdTI2cnJuZ05oUE1BSUh4Y0ZTeFdwaDV5bHZyR0hJa3pjaTlrclVEV0xZNFBTa1Aw?oc=5",
       "external": true,
       "featured": false
     }
