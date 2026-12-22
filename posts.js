@@ -1,8 +1,47 @@
-// Автоматично оновлено: 2026-12-21 17:25 UTC
+// Автоматично оновлено: 2026-12-22 15:27 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Україна отримала ще 9,85 млрд євро від Європейського Союзу в межах фінансового інструменту Ukrain...",
+      "excerpt": "",
+      "date": "22 грудня 2026",
+      "dateTS": 1797944969.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1380",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Верховна Рада звільнила Андрія Пишного з посади голови НБУ.  Поки Рада не призначить нового голов...",
+      "excerpt": "",
+      "date": "22 грудня 2026",
+      "dateTS": 1797940859.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1379",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "EURUSD нарешті отримало гарний шанс на зростання після довгої корекції. Спочатку ціль 1,08, а пот...",
+      "excerpt": "",
+      "date": "22 грудня 2026",
+      "dateTS": 1797930714.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1377",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +53,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1376",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1263,48 +1302,22 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1251",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Тепер офіційно:  Валютні інтервенції НБУ сягнули історичного рекорду - 6,708 млрд дол (+11,9%м/м)...",
-      "excerpt": "",
-      "date": "2 грудня 2026",
-      "dateTS": 1796200808.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1250",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Гривня у листопаді на №9 по рівню укріплення до долару серед всіх світових валют (коли робив міся...",
-      "excerpt": "",
-      "date": "1 грудня 2026",
-      "dateTS": 1796148239.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1248",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "В листопаді 2026 українські банки розміщали на депсертифікатах овернайт найбільші об'єми коштів -...",
-      "excerpt": "",
-      "date": "1 грудня 2026",
-      "dateTS": 1796145003.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1247",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Главред",
+      "title": "Курс долара може різко зрости у 2027 році: аналітик попередив про ризики - Главред",
+      "excerpt": "Згадка у виданні Главред",
+      "date": "21 грудня 2026",
+      "dateTS": 1797857940.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWdvY1czNTlRZ3lfMnRNdmlqN0wzVmRVVmtudEM2YzlheTBUcmlEdF9kSUVzelJaU2J5LTZad2VRNHJDLUFuSXJkalRsVzNGd0dBeE1TMU15VjV4Q1oyTUlsZGhib1lWTEtHeHB3S0JXWXpHUE1QV1d2TFhlUUFpTFE4TUk0MmlXYTJLTFpfN3ppbFVXM1BHU1hDcVo0d1c1aFR0RzdfSGU2R2tZTTU5QzZXN3lxRUZw0gG-AUFVX3lxTE1QZE83clBRYmNwZEFjdGozNFgteGtWZnRYcW9XWjl1THNPV3pwbkFqTUs2Qm96RnFVRmtEUUh0SXN1U0VHcW5ILWlhZWpkOG50TURlS09wVDJ3QXg4YU1tZ0dSU21xQ2o4NUxySVc4QXpWNGVCU1JSVnZHX3hudV82YUxlZ1dtTWZVS0E3YlBSOUdfOXZ3WUdLNFpaTFIzR0txYkxJeE5OckNHRW52ZzdQVGlvcEZHeno2Um1lLUE?oc=5",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1329,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmZhVkhUU2dDdnZrN0h1RmlBODF0VE9nTnQzV0FmSXJ1MV9vdTNpaUhGR2FNMmxYc3d0U19xUnIxbFZfd0dxcmctaWJraW0yVURRRzUyX0J3bkFTU0JGSW1Fb1dERUNWb0ZoTHF0SXNvbnZhZDgtMWVFRFZNYTVGZV9hYmdxY3pqcWFXNkxSWW5yTHFmcERYNHZMTDdOaGvSAaQBQVVfeXFMT2szeUt4RFVVLXVxV042Q2UxY0Y3bnlPUWwzS2ZrcUpkMTBvZ2JnN0ZqZGpkWlgtWXlzR3ZZM1RJNGtmd0dxRkNNT0JPYVZSQWdBVDg3QXh5ZXdRX1VBTHZaMHFPMHVvSnBIVDg1aXJ2MGVUQVFKN1E1WHRzdzlrYlBGZzE5U1luRmw4S2t3SjM3TlhVaFZjRm1USy1ocU5nRGFSS2U?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -2589,19 +2602,6 @@ const CONTENT = {
       "dateTS": 1788274143.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVJTbjlEVks5ZGR2dTdCLW8tU0FwekxUM0d6Wlo2dXdKWWNDQWdpTnQ3czF1dzdqMTREbzhlM285dWYtS2FoRUliN0F5ZWVINzIzQ1JzS2NuNmlmWUhMN2RCdW9YYWxZSFlqODg5NlVNMi1qcDJQM1hqZEZ0ekxKV0tCbkdSN1hpWG5LNVMwZVBYMldBdjRTZFM3eG83SUhyYlk5a2pvT2xLLW5lOENENWYteWJZblhudHVRR2VUVjgzTHNiMmfSAcYBQVVfeXFMUC1SU245RFZLOWRkdnU3Qi1vLVNBcHpMVDNHelpaNnV3SlljQ0FnaU50N3MxdXc3ajE0RG84ZTNvOXVmLUthaEVJYjdBeWVlSDcyM0NSc0tjbjZpZllITDdkQnVvWGFsWUhZajg4OTZVTTItanAyUDNYamRGdHpMSldLQm5HUjdYaVhuSzVTMGVQWDJXQXY0U2RTN3hvN0lIcmJZOWtqb09sSy1uZThDRDVmLXliWW5YbnR1UUdlVFY4M0xzYjJn?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "ТСН",
-      "title": "Є три сценарії: економіст ошелешив, що буде із курсом валют в Україні у вересні 2026 - ТСН",
-      "excerpt": "Згадка у виданні ТСН",
-      "date": "1 вересня 2026",
-      "dateTS": 1788246000.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONjREZE1RR2pDXzREX2lfcURRUWhWVFJZLWNpZHJuXzBuWXlUY1ZpVTR3VDlVTkgtYXFndFd1LW1IM1Z6VVJyVm05N2ZmQTZQa05QbEdCTzhtRzVvSHphTUxySTlEZTB3aFQ0MlRpaUxPQjFXTmhQRGFlcllIbWQ3SXpCSVI0UTVYRHJwRFk3TVh6WTFvMmZ5VFVWZW1rdnVFMldxTTZnY21sRGtNUG1xRGZ3UWJrU0V2R1RDNXVsTER1Z1ktQlVmeWlB0gHPAUFVX3lxTE1xNU9rNG5mZkt3Vk1TeWRhRDVIYTkxazB4MHBKdmtDRnFnSGpTMF9kN3ZJQWszZzlobl9Nc1d4ZzA3eHZjMVB4aXJLUzZqYk56V1JhSExYSVJ5MUVablhnUmN0Wnp3OTdETk0xbnd2eVlxZDY2cUp5RkRYWDhXMERUeTFiWUZwRGY4QXBEWFd1d21kamRFbnZKSmlPZFBVMHF4X1ZoQ3ZoOEpUUDlKVURVN0FqWkdkQl9NMGtCREMtRFlBZ2VldV9aandqSzJTUQ?oc=5",
       "external": true,
       "featured": false
     }
