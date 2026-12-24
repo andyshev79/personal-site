@@ -1,4 +1,4 @@
-// Автоматично оновлено: 2026-12-23 15:23 UTC
+// Автоматично оновлено: 2026-12-24 15:17 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
@@ -7,14 +7,40 @@ const CONTENT = {
       "source": "telegram",
       "tag": "telegram",
       "tagLabel": "Telegram",
-      "title": "У листопаді сільське господарство скоротилося на 55,4%м/м (найбільші темпи падіння з січня 2026)....",
+      "title": "🏭 У листопаді 2026 р. ціни виробників промислової продукції: +7,1% до попереднього місяця; +35,6%...",
+      "excerpt": "",
+      "date": "23 грудня 2026",
+      "dateTS": 1798046528.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1391",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Динаміка ВВП України по секторам економіки за 3кв2026р/р  🔴13 видів діяльності в мінусі на чолі в...",
+      "excerpt": "",
+      "date": "23 грудня 2026",
+      "dateTS": 1798045698.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1389",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "У листопаді 2026 сільське господарство скоротилося на 55,4%м/м (найбільші темпи падіння з січня 2...",
       "excerpt": "",
       "date": "23 грудня 2026",
       "dateTS": 1798039320.0,
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1388",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1276,35 +1302,22 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1268",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Щодо наслідків цього рішення вже надав кілька коментарів, тому тут писати вже не буду ))  Якщо гр...",
-      "excerpt": "",
-      "date": "3 грудня 2026",
-      "dateTS": 1796312500.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1266",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "😯💶 Євро замість долара. НБУ замінить основну курсоутворювальну валюту у 2027 році  Нацбанк почав ...",
-      "excerpt": "",
-      "date": "3 грудня 2026",
-      "dateTS": 1796303495.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1265",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Слово і Діло",
+      "title": "НБУ після відставки Пишного: чи зміниться політика регулятора та які вимоги МВФ найскладніше виконати - Слово і Діло",
+      "excerpt": "Згадка у виданні Слово і Діло",
+      "date": "23 грудня 2026",
+      "dateTS": 1798041900.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlAwN0NhS00ybTVyUVRmbUotVzlfbEZ3Y0JOazk1MWY4QThtbXA0WVV0MHF2RjFXRGwydXVSbWNEeVdBdFBLX2x5dWVzdExiSzNoVzNZV0puS3FrMUtKX09qT3Vvc0NTRlRFQ25TWGhoQlpvTlRWQWIyaXBhYXNGcFNaOGhSN2lNMEluU2t6OGhfb0NZVVZUOGVfdDB4ZklRM0lTQmxmZ3JvMzY0SVlTajZsOVlZNW4yb3g1Q0piN3hMZTU4N1pqTFJNNnlMTlVVX0NmRDc1WFFTclpFeG1WOG5MaHJJdzF5dGJWV3FvbmdyUdIB9wFBVV95cUxPSjRmUFBNd3VOcE5zMXNSZERZRzBQeWVuZG1IbWVYaTNDYVJDSm5td2ZMbjhudllDU25YVGMxNGUyMGlubW80Mk1DMzBtUndhNERRZ0V2UGRBc3pvUGRyZkpfVG5Fa2phSk1iZFBZeWJURVBXWGR6RlhxVFA5ZDdTNGZremp0eE85TVVMRE14N3A5c2MwejZjREJUSXV3OEY4TnoxTWxhRkwzOVM5Nk93SWlFWWZ5dEJJb3pLUGtMLWFBdU5ZM2RkMERLb0VlRTBNZl9LTXNlV25HZnZ1Qm1QdFVKSjBtQ2tNbDZpMF9yM2taMFlQWHZj?oc=5",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1329,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWdvY1czNTlRZ3lfMnRNdmlqN0wzVmRVVmtudEM2YzlheTBUcmlEdF9kSUVzelJaU2J5LTZad2VRNHJDLUFuSXJkalRsVzNGd0dBeE1TMU15VjV4Q1oyTUlsZGhib1lWTEtHeHB3S0JXWXpHUE1QV1d2TFhlUUFpTFE4TUk0MmlXYTJLTFpfN3ppbFVXM1BHU1hDcVo0d1c1aFR0RzdfSGU2R2tZTTU5QzZXN3lxRUZw0gG-AUFVX3lxTE1QZE83clBRYmNwZEFjdGozNFgteGtWZnRYcW9XWjl1THNPV3pwbkFqTUs2Qm96RnFVRmtEUUh0SXN1U0VHcW5ILWlhZWpkOG50TURlS09wVDJ3QXg4YU1tZ0dSU21xQ2o4NUxySVc4QXpWNGVCU1JSVnZHX3hudV82YUxlZ1dtTWZVS0E3YlBSOUdfOXZ3WUdLNFpaTFIzR0txYkxJeE5OckNHRW52ZzdQVGlvcEZHeno2Um1lLUE?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -2591,19 +2604,6 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXp5X0tscTFuRDZCNjNJQ3VDaU91QktlYWctOURQOV9EZGJ2WDYwcmVrTTA1VS1iNjExSXVkcHp0UERsSTlmV0g4WV9QRVdDXzhuWS1KdEJGNGczZUd4MGJuMmhkZ3ZsQlE5NWtpTldXT3BlSzNIYTZsU0RsSFV2ck9GQzZmWmYtT0VmN0xZTmJqZ9IBlwFBVV95cUxPOG9ieXA3MUhUdWpUMXJycHh5VjU4UU9nTUt4VUQ0YWRKQTdKN2pDN3VQZTZnSDc3ckxHa3R3N0NUTWZ6RktYQTZSQi1DN2oxb2ZyX0JnM2d6bUFXUDNNc1pKdjRvTHdQajlPWmhiZFhqdnJxWVVfN1plbEtmYUFRQmlzZW4tQWlnaVFGMjF1c2Z5Wm42SUo0?oc=5",
       "external": true,
       "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "1plus1.ua",
-      "title": "Що чекає на курс валют у вересні: економіст назвав три сценарії для гривні восени 2026 року - 1plus1.ua",
-      "excerpt": "Згадка у виданні 1plus1.ua",
-      "date": "1 вересня 2026",
-      "dateTS": 1788274143.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLVJTbjlEVks5ZGR2dTdCLW8tU0FwekxUM0d6Wlo2dXdKWWNDQWdpTnQ3czF1dzdqMTREbzhlM285dWYtS2FoRUliN0F5ZWVINzIzQ1JzS2NuNmlmWUhMN2RCdW9YYWxZSFlqODg5NlVNMi1qcDJQM1hqZEZ0ekxKV0tCbkdSN1hpWG5LNVMwZVBYMldBdjRTZFM3eG83SUhyYlk5a2pvT2xLLW5lOENENWYteWJZblhudHVRR2VUVjgzTHNiMmfSAcYBQVVfeXFMUC1SU245RFZLOWRkdnU3Qi1vLVNBcHpMVDNHelpaNnV3SlljQ0FnaU50N3MxdXc3ajE0RG84ZTNvOXVmLUthaEVJYjdBeWVlSDcyM0NSc0tjbjZpZllITDdkQnVvWGFsWUhZajg4OTZVTTItanAyUDNYamRGdHpMSldLQm5HUjdYaVhuSzVTMGVQWDJXQXY0U2RTN3hvN0lIcmJZOWtqb09sSy1uZThDRDVmLXliWW5YbnR1UUdlVFY4M0xzYjJn?oc=5",
-      "external": true,
-      "featured": false
     }
   ],
   "youtube": [
