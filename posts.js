@@ -1,8 +1,99 @@
-// Автоматично оновлено: 2026-12-24 15:17 UTC
+// Автоматично оновлено: 2026-12-25 15:22 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Чистий попит українців на золото в листопаді 2026 знизився слідом за падінням світових цін коштов...",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798202604.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1399",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Тим часом на міжбанку  активність й ліквідність наднизька але куражаться 44.80 - 44.85🤪",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798199590.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1398",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ЦИФРА ДНЯ: Українські банки в листопаді завезли абсолютно рекордний об'єм готівкової валюти - 2'1...",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798198518.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1397",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "За перші три дні торгового тижня 21-23 грудня (до святкових днів), на валютному міжбанку:  ⬆️сере...",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798192203.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1395",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Вихідний на світових ринках долар на українському міжбанку 44.89 - 44.93",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798191725.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1394",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "🤦‍♂️Уряд виділяє понад 26 млрд грн на «Зимову підтримку» (торік було 19 млрд грн)  Кабмін ухвалив...",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798186137.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1393",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Україна отримала близько 1,2 млрд доларів від Світового банку під гарантії Уряду Великої Британії...",
+      "excerpt": "",
+      "date": "24 грудня 2026",
+      "dateTS": 1798126719.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1392",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +105,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1391",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1211,97 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1275",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 2)  РИН...",
-      "excerpt": "",
-      "date": "5 грудня 2026",
-      "dateTS": 1796482284.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1274",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 1)  Гру...",
-      "excerpt": "",
-      "date": "5 грудня 2026",
-      "dateTS": 1796482263.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1273",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "EURUSD відновлюється після публікації слабкої статистики по ринку праці США, яка може вимусити ФР...",
-      "excerpt": "",
-      "date": "4 грудня 2026",
-      "dateTS": 1796396308.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1272",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "❗️Тільки для підписників каналу:  💵 Сезонна середня динаміка курсу гривні до долару за 27 років (...",
-      "excerpt": "",
-      "date": "4 грудня 2026",
-      "dateTS": 1796392006.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1271",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "EURUSD сьогодні занурювався нижче за 1,08. Але поки втримав рівень. Поки...",
-      "excerpt": "",
-      "date": "4 грудня 2026",
-      "dateTS": 1796387964.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1270",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Україна отримала ще 1,8 млрд євро від ЄС в межах Ukraine Support Loan. Кошти будуть спрямовані на...",
-      "excerpt": "",
-      "date": "4 грудня 2026",
-      "dateTS": 1796387157.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1269",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Біткоїн впав нижче 50К (49990 дол), але швидко відскочив. Паніка й екстремальний рівень страху. А...",
-      "excerpt": "",
-      "date": "4 грудня 2026",
-      "dateTS": 1796376593.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1268",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1393,6 +1393,19 @@ const CONTENT = {
       "dateTS": 1797570000.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUIzTGVSbWw5aUhsbWJzMG1ZNVBZREI5Qm8zRlNJNVFBamw1VWJmOU1BVW5lTV96M0gxUDJRRlpKcDh4UTVrR2Q2Z3dVUlBOU1pZcllRNFlOWWFjRzRXdlhnTUY3cDNrU18tRUtMdFB6TGN4Q2QxWVVjWl9ZZi1XX1JGcWRQWjUtRmxnbWpxRdIBlAFBVV95cUxNWklTaEpGby16UHU0Um1pVE9LTGpBaUo0b2hnTDBzYU1aWU1iM0Zra0ViekVXSTd3TW01LTJ1anJiQm44WDhKQzllQmk5OFR3OUh6YWw4Y0dWbVpQYmF1a1ZKS01DTnF3UDBKVlVObmNFRGZIRTM5V3FPNXo2VUN2SHdvMTljNXd4TmNYaktEVEFYZjk4?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Долар готує \"сюрприз\": економісти розкрили, на чому можна швидко заробити - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "17 грудня 2026",
+      "dateTS": 1797480000.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2pLS3p2TnJ1SHBHODhBeVgyUGlWS2hjcWRJc2MzWE05R0w2Umt0M2ZiODVJN0hzVGlNdGNBVkhLZ0RHaVUxdU1sVG1tT1FXOFh0YTA5TDVYS2s3R0prb2VUc1dGVENiNkVwNDh6YjBNR2xhWV8zc2ZOSzBpek5uY3plbC1xd09aUzhrNW93UDBIUF9pZ0hFOEE1bFFMdU9oNXVEeEhDRlJOS2gzS1VITQ?oc=5",
       "external": true,
       "featured": false
     },
@@ -2589,19 +2602,6 @@ const CONTENT = {
       "dateTS": 1788537000.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYkF1RGFBQVdNTmtaUmRGRFZiRWtncGhRZ3pmV1pyWnRTSTN4QTVHREF3OVo5TnJHUmJ6SGtOWlZGamduQzlkZjE1Ml9XQmtaZ3k0ZUZILXJZdnJEMkxndFRkdjlBZ1ZDM0dCTW5YMjkyTE54bzlGeUNNdDVfbWotNGk3eExnaDF0ZFFfVW9XRkNNSEpMRkVFUnJiM2U4YUNtUWNySW1hUVVCVWUxSUZiVXIzdk9iUjMwbnhqUXZlTVJvaUxFeUR1dURsRG44QdIB0wFBVV95cUxQTWlpSWVVNDFEZE12QUhWNW94S2tFVndVRE9uOEgyTUpnaWwxRFBRWFloQkU5T3ZOa1hveFJNdXVWV01NRHJ5OV85U1dsVFh2NDJWYXF2bVVYeWFsaEl0V2Vwei1IbThUVTUwMFJoZENPT2xuZFVhUjdLT20zNFJOYmY1ZUxqMldCdTVYaDQzd3FEQTU5eVNVVU9TejVxWjdZb1BNUWRWY1ZISUdsS1NiWGFIR0lIV1dPZGlsenlsQ3NLUGVEbjZEOGJYcEFZeE9VWGQ4?oc=5",
-      "external": true,
-      "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "РБК-Україна",
-      "title": "Банкнота 2000 грн може стати новою нормою для закупівель: аналітик пояснив, що буде з цінами - РБК-Україна",
-      "excerpt": "Згадка у виданні РБК-Україна",
-      "date": "4 вересня 2026",
-      "dateTS": 1788524100.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXp5X0tscTFuRDZCNjNJQ3VDaU91QktlYWctOURQOV9EZGJ2WDYwcmVrTTA1VS1iNjExSXVkcHp0UERsSTlmV0g4WV9QRVdDXzhuWS1KdEJGNGczZUd4MGJuMmhkZ3ZsQlE5NWtpTldXT3BlSzNIYTZsU0RsSFV2ck9GQzZmWmYtT0VmN0xZTmJqZ9IBlwFBVV95cUxPOG9ieXA3MUhUdWpUMXJycHh5VjU4UU9nTUt4VUQ0YWRKQTdKN2pDN3VQZTZnSDc3ckxHa3R3N0NUTWZ6RktYQTZSQi1DN2oxb2ZyX0JnM2d6bUFXUDNNc1pKdjRvTHdQajlPWmhiZFhqdnJxWVVfN1plbEtmYUFRQmlzZW4tQWlnaVFGMjF1c2Z5Wm42SUo0?oc=5",
       "external": true,
       "featured": true
     }
