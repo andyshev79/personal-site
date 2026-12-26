@@ -1,8 +1,34 @@
-// Автоматично оновлено: 2026-12-25 15:22 UTC
+// Автоматично оновлено: 2026-12-26 14:35 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "У грудні 2026 Україна вже отримала приблизно $20,5 млрд, з них на $10,9 млрд на оборону й $9,6 мл...",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798212849.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1401",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Україна отримала понад 1,4 млрд доларів від Світового банку за підтримки Японії.  Кошти вже надій...",
+      "excerpt": "",
+      "date": "25 грудня 2026",
+      "dateTS": 1798212381.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1400",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +40,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1399",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1276,32 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1279",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 4 - гра...",
-      "excerpt": "",
-      "date": "5 грудня 2026",
-      "dateTS": 1796482422.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1276",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 3)  ОЧІ...",
-      "excerpt": "",
-      "date": "5 грудня 2026",
-      "dateTS": 1796482334.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1275",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1432,6 +1432,19 @@ const CONTENT = {
       "dateTS": 1797235905.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0tTTUdPbG5yMWlseG80RzZqTkFaOGYwNm1YX1pRQk1tcXQxbXBqc09SSjVnYlpRRDcwdjVvNks0YlFueVh6dEJFUnBNSTVmbGRNM1VvRVVoVjc3RkYxcVR2X0ZRS2g1bFVVaFVYN0xsa2oyS3E4TjItWFJjbDcwYmxrcEl4THdGY0Q1cFR1Y3I0MFNvV0tHUFVBNA?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Бюджет-2027 ухвалено: як зростуть зарплати та пенсії, що буде з доларом і чи вистачить грошей на все - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "12 грудня 2026",
+      "dateTS": 1797062400.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXV6ZWExZFUwVktuU0Q2T05fSUdZUGJCX3UyZEtiWE95MW1uVWI5MVNzc1VGVV9wemhQSTJpbXlFSDZyaC1fLURSQ0FVNUFYYWtaTkpmZ1Nsc0hKMzRialBLTlZwWGxRUFc0OXJZN0JZWnh0YnBJRk5rZDl0N2Y5d3ZVaEt4b1RhMTRrODJ5cHVvUTUyTFNlTkk2OUxDOXZfbU13UkZTVmNSbExGLWNwem5mWC11V2x4TFRQQmF4WVpXM3A2VU9vUnA4UmtsYWtGaEUtZUFVMlNlMnJD0gHiAUFVX3lxTFAtUkcyY0plUmFsTlRYQTFfcnk2WDdQekN5NFByWlYxcjZHcWV3Q3Z1bDFmR2R0Mm9YOVJ2UFZFSGpoUUFhNlU3YWtqeE5EM1RtYlBKS0Y0YTVYODJGcV9FUVhxTXdyTS1DMTlWTGpZaWhQcktRcTdKMVg4WlRoaDhNcVZ4UmRqRG4zNVJTVDlPeTNEeHJ0MERDbnZPdERjdFZfbURubW5sdnhsUjFPSjBRbElDY0c4cGRFTVZwUUEtQ2pESnpxZUZvUzQwZ3JVTjRzUWlJaUlFX3VtVjNxb2l6LVE?oc=5",
       "external": true,
       "featured": false
     },
@@ -2591,19 +2604,6 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWN2MlQ0UGx1Z3FVMTRMQ0t4UkJJNHE2WUZhRUFPRWVZcllOVHJPejFTNmtOV0l3U0dXSm5MOXM1OXNFc1JzVl9qMnhxVkx4eVA0WWJ0eWNKZ05ITDZDY29HQTFueWRTc1c2S2VNTWR3dld2NnREaGIwbGxNMDRDYmVZMU1rNEQySHhydkx5ZE10dVJDMW4ySFpqQ3pMakZucWVicXE2LWFrSVZDRTZlOUdn0gGyAUFVX3lxTE51Y3YyVDRQbHVncVUxNExDS3hSQkk0cTZZRmFFQU9FZVlyWU5Uck96MVM2a05XSXdTR1dKbkw5czU5c0VzUnNWX2oyeHFWTHh5UDRZYnR5Y0pnTkhMNkNjb0dBMW55ZFNzVzZLZU1NZHd2V3Y2dERoYjBsbE0wNENiZVkxTWs0RDJIeHJ2THlkTXR1UkMxbjJIWmpDekxqRm5xZWJxcTYtYWtJVkNFNmU5R2c?oc=5",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "From-UA",
-      "title": "Чи потрібна Україні банкнота номіналом 5000 грн — оцінка інфляції та купівельної спроможності від аналітика - From-UA",
-      "excerpt": "Згадка у виданні From-UA",
-      "date": "4 вересня 2026",
-      "dateTS": 1788537000.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYkF1RGFBQVdNTmtaUmRGRFZiRWtncGhRZ3pmV1pyWnRTSTN4QTVHREF3OVo5TnJHUmJ6SGtOWlZGamduQzlkZjE1Ml9XQmtaZ3k0ZUZILXJZdnJEMkxndFRkdjlBZ1ZDM0dCTW5YMjkyTE54bzlGeUNNdDVfbWotNGk3eExnaDF0ZFFfVW9XRkNNSEpMRkVFUnJiM2U4YUNtUWNySW1hUVVCVWUxSUZiVXIzdk9iUjMwbnhqUXZlTVJvaUxFeUR1dURsRG44QdIB0wFBVV95cUxQTWlpSWVVNDFEZE12QUhWNW94S2tFVndVRE9uOEgyTUpnaWwxRFBRWFloQkU5T3ZOa1hveFJNdXVWV01NRHJ5OV85U1dsVFh2NDJWYXF2bVVYeWFsaEl0V2Vwei1IbThUVTUwMFJoZENPT2xuZFVhUjdLT20zNFJOYmY1ZUxqMldCdTVYaDQzd3FEQTU5eVNVVU9TejVxWjdZb1BNUWRWY1ZISUdsS1NiWGFIR0lIV1dPZGlsenlsQ3NLUGVEbjZEOGJYcEFZeE9VWGQ4?oc=5",
-      "external": true,
-      "featured": true
     }
   ],
   "youtube": [
