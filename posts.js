@@ -1,4 +1,4 @@
-// Автоматично оновлено: 2026-12-26 14:35 UTC
+// Автоматично оновлено: 2026-12-27 14:57 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
@@ -1373,6 +1373,19 @@ const CONTENT = {
     {
       "source": "news",
       "tag": "news",
+      "tagLabel": "OBOZ.UA",
+      "title": "Світові запаси нафти вичерпані. Криза наближується - OBOZ.UA",
+      "excerpt": "Згадка у виданні OBOZ.UA",
+      "date": "19 грудня 2026",
+      "dateTS": 1797692940.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0hoZm5pMEpxd2g4MTJiZmZxYzI0OXFlcjgxQlBJNkN2djZPZTlOcFVHa3RiaWtqVWplaVQzNlZ2S1h3UDI0X3owb2IwWV9CMzhHSHNHMjU2YUFIQnlwM3g5cjg2UWhNLTZmOVhkRDhfeHNsWlRXNVgyQ3JPdWZSSEZPOG1rQ0JXOEwxOVZxa0t3RzM2SlNIUFM0X1UzOHpiNmtOQmhKYkFTQdIBrwFBVV95cUxPSHMxVE1Qd1RsMjFqMUE4M3VhZEpJNXlhVlVjQ1pFRi0yNGdMTFl0SWRscDVZWEQ2QWdQOFVPT2pPcmlidG52dWUwbkNoeTd6WF9yQk1BMmJRVzNSOVhydTlWdEdCYUU1TGRLWmI5WWFWeURtb1NWeTM4ZjcyRHdfS0VMSHFRclZPcEpBWFA5Uk5LMUVwS2tQS0NHSGs2QThONk8zTy1yNF9zRWY3V21J?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
       "tagLabel": "FaceNews.ua",
       "title": "Finance.ua: аналітик радить купувати валюту потроху, без паніки - FaceNews.ua",
       "excerpt": "Згадка у виданні FaceNews.ua",
@@ -2420,19 +2433,6 @@ const CONTENT = {
       "dateTS": 1789653600.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHMxVE1Qd1RsMjFqMUE4M3VhZEpJNXlhVlVjQ1pFRi0yNGdMTFl0SWRscDVZWEQ2QWdQOFVPT2pPcmlidG52dWUwbkNoeTd6WF9yQk1BMmJRVzNSOVhydTlWdEdCYUU1TGRLWmI5WWFWeURtb1NWeTM4ZjcyRHdfS0VMSHFRclZPcEpBWFA5Uk5LMUVwS2tQS0NHSGs2QThONk8zTy1yNF9zRWY3V21J0gGvAUFVX3lxTE9IczFUTVB3VGwyMWoxQTgzdWFkSkk1eWFWVWNDWkVGLTI0Z0xMWXRJZGxwNVlYRDZBZ1A4VU9Pak9yaWJ0bnZ1ZTBuQ2h5N3pYX3JCTUEyYlFXM1I5WHJ1OVZ0R0JhRTVMZEtaYjlZYVZ5RG1vU1Z5MzhmNzJEd19LRUxIcVFyVk9wSkFYUDlSTksxRXBLa1BLQ0dIazZBOE42TzNPLXI0X3NFZjdXbUk?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "OBOZ.UA",
-      "title": "Світові запаси нафти вичерпані. Криза наближується - OBOZ.UA",
-      "excerpt": "Згадка у виданні OBOZ.UA",
-      "date": "17 вересня 2026",
-      "dateTS": 1789628400.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0hoZm5pMEpxd2g4MTJiZmZxYzI0OXFlcjgxQlBJNkN2djZPZTlOcFVHa3RiaWtqVWplaVQzNlZ2S1h3UDI0X3owb2IwWV9CMzhHSHNHMjU2YUFIQnlwM3g5cjg2UWhNLTZmOVhkRDhfeHNsWlRXNVgyQ3JPdWZSSEZPOG1rQ0JXOEwxOVZxa0t3RzM2SlNIUFM0X1UzOHpiNmtOQmhKYkFTQdIBrwFBVV95cUxPSHMxVE1Qd1RsMjFqMUE4M3VhZEpJNXlhVlVjQ1pFRi0yNGdMTFl0SWRscDVZWEQ2QWdQOFVPT2pPcmlidG52dWUwbkNoeTd6WF9yQk1BMmJRVzNSOVhydTlWdEdCYUU1TGRLWmI5WWFWeURtb1NWeTM4ZjcyRHdfS0VMSHFRclZPcEpBWFA5Uk5LMUVwS2tQS0NHSGs2QThONk8zTy1yNF9zRWY3V21J?oc=5",
       "external": true,
       "featured": false
     },
