@@ -1,8 +1,34 @@
-// Автоматично оновлено: 2026-12-27 14:57 UTC
+// Автоматично оновлено: 2026-12-28 18:21 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Якщо наслідком атаки по Кубі буде удар кубинцями по нафтодобуванню в Мексиканській затоці - це мо...",
+      "excerpt": "",
+      "date": "28 грудня 2026",
+      "dateTS": 1798446831.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1403",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "З фразою Трампа: США готовы помочь Кубе стать свободной, радостной и успешной  США завдали удару ...",
+      "excerpt": "",
+      "date": "28 грудня 2026",
+      "dateTS": 1798445371.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1402",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +40,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1401",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1274,32 +1300,6 @@ const CONTENT = {
       "dateTS": 1796569590.0,
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1281",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "https://youtu.be/K6Y1Wl0e6Pc  00:00 Вступ 00:35 Результати тижня 30.11 - 05.12 04:18 Міжбанк бала...",
-      "excerpt": "",
-      "date": "5 грудня 2026",
-      "dateTS": 1796482592.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1280",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "ТИЖНЕВИЙ ОГЛЯД ВАЛЮТНОГО РИНКУ УКРАЇНИ:  ЄВРО НА РІЧНИХ МІНІМУМАХ, КОЛИ КУПУВАТИ (частина 5 - Бон...",
-      "excerpt": "",
-      "date": "5 грудня 2026",
-      "dateTS": 1796482554.0,
-      "readTime": "2 хв",
-      "url": "https://t.me/shevchyshyn_trends/1279",
       "external": true,
       "featured": false
     }
