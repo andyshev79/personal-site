@@ -1,8 +1,99 @@
-// Автоматично оновлено: 2026-12-28 18:21 UTC
+// Автоматично оновлено: 2026-12-29 16:06 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Міжбанк долар 45.17 - 45.21  друга половина дня дуже активно пішов імпульс ймовірно зберіжеться й...",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798553044.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1411",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Ось що ми маємо попередньо по листопаду 2026 (р/р): 🔴 Агро+тваринництво  -19,1% 🔴 Роздрібні прода...",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798545915.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1410",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "РОЗДРІБНІ ПРОДАЖІ ВПЕРШЕ З ЛЮТОГО 2023 ПАДАЮТЬ У РІЧНОМУ ВИМІРІ Сезон розпродажів листопада не да...",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798542753.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1409",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "РОЗДРІБНІ ПРОДАЖІ ВПЕРШЕ З ЛЮТОГО 2023 ПАДАЮТЬ У РІЧНОМУ ВИМІРІ Сезон розпродажів листопада не да...",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798542728.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1407",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "💰СЕРЕДНЯ ЗАРПЛАТА В ЛИСТОПАДІ ЗНИЗИЛАСЬ НА 1,4%",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798540738.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1406",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "💰СЕРЕДНЯ ЗАРПЛАТА В ЛИСТОПАДІ ЗНИЗИЛАСЬ НА 1,4%  Середня заробітна плата у листопаді 2026: 33'018...",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798540698.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1405",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "ЦИФРА ДНЯ: В п'ятницю 25 грудня 2026 через канали Казначейства в систему було додано 122 млрд грн...",
+      "excerpt": "",
+      "date": "29 грудня 2026",
+      "dateTS": 1798539395.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1404",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +105,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1403",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1211,97 +1302,6 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1289",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Найбільш популярною готівковою валютою серед українців у листопаді 2026 став долар.  🇺🇸 Українці ...",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796659529.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1288",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Міжнародні резерви України збільшилися на 7,3 млрд дол до 56,4 млрд дол за підсумками листопада  ...",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796654102.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1286",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Міжбанк долар відкат до 44.97 - 45.01",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796648988.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1285",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "На вихідних ставки на Полімаркеті на військові дії рф проти якоїсь країни ЄС до 31 грудня 2026 ся...",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796637991.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1284",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Співвідношення смертей до народжуванності в Україні за 1П2026р.  Український схід, та сама «росій...",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796635454.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1283",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Крупные биржи США сегодня открыли возможность торговли 23/5 (23 торговых часа 5 дней в неделю), з...",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796634448.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1282",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "🌐 МВФ домовився з Україною на рівні персоналу про 2-й і 3-й перегляди програми. Це близько 1,6 мл...",
-      "excerpt": "",
-      "date": "6 грудня 2026",
-      "dateTS": 1796569590.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1281",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
@@ -1458,6 +1458,19 @@ const CONTENT = {
       "dateTS": 1797062400.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXV6ZWExZFUwVktuU0Q2T05fSUdZUGJCX3UyZEtiWE95MW1uVWI5MVNzc1VGVV9wemhQSTJpbXlFSDZyaC1fLURSQ0FVNUFYYWtaTkpmZ1Nsc0hKMzRialBLTlZwWGxRUFc0OXJZN0JZWnh0YnBJRk5rZDl0N2Y5d3ZVaEt4b1RhMTRrODJ5cHVvUTUyTFNlTkk2OUxDOXZfbU13UkZTVmNSbExGLWNwem5mWC11V2x4TFRQQmF4WVpXM3A2VU9vUnA4UmtsYWtGaEUtZUFVMlNlMnJD0gHiAUFVX3lxTFAtUkcyY0plUmFsTlRYQTFfcnk2WDdQekN5NFByWlYxcjZHcWV3Q3Z1bDFmR2R0Mm9YOVJ2UFZFSGpoUUFhNlU3YWtqeE5EM1RtYlBKS0Y0YTVYODJGcV9FUVhxTXdyTS1DMTlWTGpZaWhQcktRcTdKMVg4WlRoaDhNcVZ4UmRqRG4zNVJTVDlPeTNEeHJ0MERDbnZPdERjdFZfbURubW5sdnhsUjFPSjBRbElDY0c4cGRFTVZwUUEtQ2pESnpxZUZvUzQwZ3JVTjRzUWlJaUlFX3VtVjNxb2l6LVE?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "OBOZ.UA",
+      "title": "17 тис. працівників і мільярди податків: війна змушує \"АрселорМіттал Кривий Ріг\" зупинитися - OBOZ.UA",
+      "excerpt": "Згадка у виданні OBOZ.UA",
+      "date": "9 грудня 2026",
+      "dateTS": 1796803200.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObEhuMWtpcllXMmlnUnJNZG1nMVVWVGM4N19BME8wN0E0TmVaSEx6bEI1anpYaEtGV0Fpck5XTExIZERkcDhKenM2RjI2NllLY2o1Mm0tbG4xRVRTUDU0Wjd5ekc0VWRjRlhmNUI3MFlhallmb3RJSFFJUXNTYkF4dnRMWjdkUnpsenNoRE9CSGc0bU84dmZteGFnRW1TVUlRM3ZZanZNTGZKejU4Y09IUjFUY3IySTY1NFBGM2M4R2dYbjhJ0gHKAUFVX3lxTFB5a0dVdjNyZmdad0lWQU5CTHdQTmdDT2x0ZVdkLVg2clhZMEJiYXd2Wk5SbFlNbXZLVXNVbzlyMFlXcWE3bUtzcmhUVy1yQVZmT2YyUlNGQzBSLWJsMGNCWVkxVlpoUXlIZmZGS2JUXzhjeUl2UWIwUmdtMnZUMlhZTnFfaU5hYkVZbktxeEcwNHhFdjQ3MTdZNTJKTElBLU1qVjZjTjZGT2NvYjNWb2pHT1dYMkcydml1dUpXSE9WYjdlcy1GS3NKZGc?oc=5",
       "external": true,
       "featured": false
     },
@@ -2316,19 +2329,6 @@ const CONTENT = {
       "dateTS": 1790492400.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBENGt0UlV5QmxxRk1keXA4ZFJVSDQ2VG90b1RYLVBRS1RfWTNKRGxnaU16SXB5ajNibU5CT1A1V1EwcUduXzlpTzA5SkR6NHZaZURFbWpidk96UdIBX0FVX3lxTFBlbTNpMVNoZXUzMnkzcF94NU9jOVRjd3FtZkhOemhqRWFsWlZlQ1MwSE5CaFhFZ0pnTFVIYlR2LVhnUlN3OHhpeXhta2Z4bm44TmNkenpGLUNIdGR2XzA0?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "OBOZ.UA",
-      "title": "17 тис. працівників і мільярди податків: війна змушує \"АрселорМіттал Кривий Ріг\" зупинитися - OBOZ.UA",
-      "excerpt": "Згадка у виданні OBOZ.UA",
-      "date": "25 вересня 2026",
-      "dateTS": 1790319600.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObEhuMWtpcllXMmlnUnJNZG1nMVVWVGM4N19BME8wN0E0TmVaSEx6bEI1anpYaEtGV0Fpck5XTExIZERkcDhKenM2RjI2NllLY2o1Mm0tbG4xRVRTUDU0Wjd5ekc0VWRjRlhmNUI3MFlhallmb3RJSFFJUXNTYkF4dnRMWjdkUnpsenNoRE9CSGc0bU84dmZteGFnRW1TVUlRM3ZZanZNTGZKejU4Y09IUjFUY3IySTY1NFBGM2M4R2dYbjhJ0gHKAUFVX3lxTFB5a0dVdjNyZmdad0lWQU5CTHdQTmdDT2x0ZVdkLVg2clhZMEJiYXd2Wk5SbFlNbXZLVXNVbzlyMFlXcWE3bUtzcmhUVy1yQVZmT2YyUlNGQzBSLWJsMGNCWVkxVlpoUXlIZmZGS2JUXzhjeUl2UWIwUmdtMnZUMlhZTnFfaU5hYkVZbktxeEcwNHhFdjQ3MTdZNTJKTElBLU1qVjZjTjZGT2NvYjNWb2pHT1dYMkcydml1dUpXSE9WYjdlcy1GS3NKZGc?oc=5",
       "external": true,
       "featured": false
     },
