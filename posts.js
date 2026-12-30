@@ -1,4 +1,4 @@
-// Автоматично оновлено: 2026-12-29 16:06 UTC
+// Автоматично оновлено: 2026-12-30 15:47 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
@@ -1321,19 +1321,6 @@ const CONTENT = {
     {
       "source": "news",
       "tag": "news",
-      "tagLabel": "Главред",
-      "title": "Курс долара може різко зрости у 2027 році: аналітик попередив про ризики - Главред",
-      "excerpt": "Згадка у виданні Главред",
-      "date": "21 грудня 2026",
-      "dateTS": 1797857940.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWdvY1czNTlRZ3lfMnRNdmlqN0wzVmRVVmtudEM2YzlheTBUcmlEdF9kSUVzelJaU2J5LTZad2VRNHJDLUFuSXJkalRsVzNGd0dBeE1TMU15VjV4Q1oyTUlsZGhib1lWTEtHeHB3S0JXWXpHUE1QV1d2TFhlUUFpTFE4TUk0MmlXYTJLTFpfN3ppbFVXM1BHU1hDcVo0d1c1aFR0RzdfSGU2R2tZTTU5QzZXN3lxRUZw0gG-AUFVX3lxTE1QZE83clBRYmNwZEFjdGozNFgteGtWZnRYcW9XWjl1THNPV3pwbkFqTUs2Qm96RnFVRmtEUUh0SXN1U0VHcW5ILWlhZWpkOG50TURlS09wVDJ3QXg4YU1tZ0dSU21xQ2o4NUxySVc4QXpWNGVCU1JSVnZHX3hudV82YUxlZ1dtTWZVS0E3YlBSOUdfOXZ3WUdLNFpaTFIzR0txYkxJeE5OckNHRW52ZzdQVGlvcEZHeno2Um1lLUE?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
       "tagLabel": "ТСН",
       "title": "Долар може побити новий рекорд: аналітик назвав курс на 2027 рік - ТСН",
       "excerpt": "Згадка у виданні ТСН",
@@ -1367,6 +1354,19 @@ const CONTENT = {
       "dateTS": 1797851886.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHYzNDZFMlF4QWQtMW91SVprR2FOcG1xODduWjZOVXRqSkx5M0tUWXhsU25KN2tYbDMxNGY2NFA1clhMM3QxZllsUUJfYkY2cHh1NTZMZkhtdTllYkg5UnVXc2ZoUUhuNnRTNFNnbnE4MUdkUFg3M2RCNnJ4enZJLQ?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "Главред",
+      "title": "Курс долара може різко зрости у 2027 році: аналітик попередив про ризики - Главред",
+      "excerpt": "Згадка у виданні Главред",
+      "date": "21 грудня 2026",
+      "dateTS": 1797840000.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWdvY1czNTlRZ3lfMnRNdmlqN0wzVmRVVmtudEM2YzlheTBUcmlEdF9kSUVzelJaU2J5LTZad2VRNHJDLUFuSXJkalRsVzNGd0dBeE1TMU15VjV4Q1oyTUlsZGhib1lWTEtHeHB3S0JXWXpHUE1QV1d2TFhlUUFpTFE4TUk0MmlXYTJLTFpfN3ppbFVXM1BHU1hDcVo0d1c1aFR0RzdfSGU2R2tZTTU5QzZXN3lxRUZw0gG-AUFVX3lxTE1QZE83clBRYmNwZEFjdGozNFgteGtWZnRYcW9XWjl1THNPV3pwbkFqTUs2Qm96RnFVRmtEUUh0SXN1U0VHcW5ILWlhZWpkOG50TURlS09wVDJ3QXg4YU1tZ0dSU21xQ2o4NUxySVc4QXpWNGVCU1JSVnZHX3hudV82YUxlZ1dtTWZVS0E3YlBSOUdfOXZ3WUdLNFpaTFIzR0txYkxJeE5OckNHRW52ZzdQVGlvcEZHeno2Um1lLUE?oc=5",
       "external": true,
       "featured": false
     },
