@@ -1,4 +1,4 @@
-// Автоматично оновлено: 2026-12-30 15:47 UTC
+// Автоматично оновлено: 2026-12-31 15:53 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
@@ -1308,6 +1308,19 @@ const CONTENT = {
     {
       "source": "news",
       "tag": "news",
+      "tagLabel": "Волинь 24 - новини Волині та Луцька",
+      "title": "Волинян чекають важливі зміни у 2027 році: що буде з зарплатами, пенсіями та цінами - Волинь 24 - новини Волині та Луцька",
+      "excerpt": "Згадка у виданні Волинь 24 - новини Волині та Луцька",
+      "date": "31 грудня 2026",
+      "dateTS": 1798702789.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVdHczQyZ1ppV3I3MWdmUGU5ZXVrR2hDbERWOUZOSV9vM0VqYU5WbkVodVVxbFZBY3pDekdpVHA4Z0lMNXZWdEw3NDJfa2RDMFdqczhEUGF3S0xBUmZ4ZGs4ZWlIemhCbDluSXRiMzVGWjhOLWNsWHFDLWxNcDBZYzBZRGZRc3N4aC12blBUOElZcmNKWUVUbXRNQVUtU1lyNzRxd09wRGVST0VCXzcyYlNGejZVd1puVmxz?oc=5",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "news",
+      "tag": "news",
       "tagLabel": "Слово і Діло",
       "title": "НБУ після відставки Пишного: чи зміниться політика регулятора та які вимоги МВФ найскладніше виконати - Слово і Діло",
       "excerpt": "Згадка у виданні Слово і Діло",
@@ -2589,19 +2602,6 @@ const CONTENT = {
       "dateTS": 1788764400.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHNXQlZVQ3lFUVJPZ0VVUExqSnNPeVpmMGk2MC1Od1dxbFdlUWI1bl9Mck1lcnJwZlYwZE4zV0hjbF9hS2YtMlRudFVWd3JnZzJsQ1pGZlBRMDhySERLbTRJSVhMdUlOemFvT1FmX2ExT1J4N3h5UzBON1lIa0M5dkNCeGpZakswZmtQN1NvV2VLYkxoZDJlaVdBU2VyNUoyaEE?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "focus.ua",
-      "title": "Долар готують до стрибка: курс може піднятися навіть вище за 45 грн - focus.ua",
-      "excerpt": "Згадка у виданні focus.ua",
-      "date": "6 вересня 2026",
-      "dateTS": 1788701574.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWN2MlQ0UGx1Z3FVMTRMQ0t4UkJJNHE2WUZhRUFPRWVZcllOVHJPejFTNmtOV0l3U0dXSm5MOXM1OXNFc1JzVl9qMnhxVkx4eVA0WWJ0eWNKZ05ITDZDY29HQTFueWRTc1c2S2VNTWR3dld2NnREaGIwbGxNMDRDYmVZMU1rNEQySHhydkx5ZE10dVJDMW4ySFpqQ3pMakZucWVicXE2LWFrSVZDRTZlOUdn0gGyAUFVX3lxTE51Y3YyVDRQbHVncVUxNExDS3hSQkk0cTZZRmFFQU9FZVlyWU5Uck96MVM2a05XSXdTR1dKbkw5czU5c0VzUnNWX2oyeHFWTHh5UDRZYnR5Y0pnTkhMNkNjb0dBMW55ZFNzVzZLZU1NZHd2V3Y2dERoYjBsbE0wNENiZVkxTWs0RDJIeHJ2THlkTXR1UkMxbjJIWmpDekxqRm5xZWJxcTYtYWtJVkNFNmU5R2c?oc=5",
       "external": true,
       "featured": false
     }
