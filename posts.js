@@ -1,8 +1,21 @@
-// Автоматично оновлено: 2026-12-31 15:53 UTC
+// Автоматично оновлено: 2027-01-01 16:14 UTC
 // НЕ редагуй вручну — файл перезаписується GitHub Actions щодня
 
 const CONTENT = {
   "telegram": [
+    {
+      "source": "telegram",
+      "tag": "telegram",
+      "tagLabel": "Telegram",
+      "title": "Ми всі бажаємо один одному здоров'я та добробуту. А ще мудрості, сил та удачі для реалізації всьо...",
+      "excerpt": "",
+      "date": "31 грудня 2026",
+      "dateTS": 1798735086.0,
+      "readTime": "1 хв",
+      "url": "https://t.me/shevchyshyn_trends/1412",
+      "external": true,
+      "featured": true
+    },
     {
       "source": "telegram",
       "tag": "telegram",
@@ -14,7 +27,7 @@ const CONTENT = {
       "readTime": "1 хв",
       "url": "https://t.me/shevchyshyn_trends/1411",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "telegram",
@@ -1289,22 +1302,35 @@ const CONTENT = {
       "url": "https://t.me/shevchyshyn_trends/1290",
       "external": true,
       "featured": false
-    },
-    {
-      "source": "telegram",
-      "tag": "telegram",
-      "tagLabel": "Telegram",
-      "title": "Цифра дня: частка операцій купівлі готівкової валюти населенням досягла найменшого рівня з початк...",
-      "excerpt": "",
-      "date": "7 грудня 2026",
-      "dateTS": 1796659912.0,
-      "readTime": "1 хв",
-      "url": "https://t.me/shevchyshyn_trends/1289",
-      "external": true,
-      "featured": false
     }
   ],
   "news": [
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Курс долара в січні 2027 року готує сюрпризи: економісти здивували поясненням - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "1 січня 2027",
+      "dateTS": 1798806132.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk9ma3YyOHB1ZUd6VHdUR3JJRkhoSFFFT2dwQ3FFbU41TjlEeUtmQWxPMmdzQVRpM0J6Q3lPcktvZVJCNkI0bzFfeE5Qd25oZlFKVzIyTVlaeWdLVm9TeU9nS3UxSzBMWjBoYW1ZT0VBT1V6NFdMUHN5U1JNSndHRlQ5b0dlbXAtai1vdllHcjM4Z3NiTVJoQXN1XzZWYjhNdzk0WHJfRW4wazFFWjh1NTVlTDBaV0kwbGln0gHAAUFVX3lxTE15S0tRdkZkUDcydEpoUjZYVm1VZVJKS2pZSjdQQVBmN1lKSUFHazNoZURtQ0hMcFdBZmlicVF0clQxdkJiUWdQOXVFX0FISEUxajhvLTJMWnR1MzlscWV3MjJ6dXM3eUlKZkVkbkh6bkxScFFVVHRhaVBZVVR3SG16NXZ1T0EtOUpKbDZ2QmZMLUswaWdaT3A5MlRmTFF0amxlak1GSkE3MGpQbHpTS1NfS3d2VnVodVplcndZbEtrQQ?oc=5",
+      "external": true,
+      "featured": true
+    },
+    {
+      "source": "news",
+      "tag": "news",
+      "tagLabel": "MY.UA",
+      "title": "Економічний прогноз на січень 2027: кому дадуть грошей і перерахують виплати - MY.UA",
+      "excerpt": "Згадка у виданні MY.UA",
+      "date": "1 січня 2027",
+      "dateTS": 1798779838.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFBGXzR5czhzaDQ3MUtRTjhxNGI2bElENkpUenhwSnU2NzlySW1pempJalAxcHlWWV9xekIxQXhGM3p2M3p5RzZZQVNSRGR3WUVCbkFPV0FMSDYxM19tbHUtMnFSSS1zZXpvRWtoMUhheU16X0o2b09qMW5oSUg0cGlZNG14MXB0cm54VmZ1WjFTR1BGUkFZcWQ5VmV4NHNxbUlfcDZHbzR2ZWw2R2NWc0pOUXAyYzlnY0HSAbsBQVVfeXFMUFNXM05GRjBQLXpMamdtaUJvZTRxTF9CU2Q2N2RXR2FuRmxyMUl4N1hPaEgzQmc2YlU2Q2hvWmpfQ1N4ckxyR3ZZR0tCYlFoNGVFc0gxRUY4dUpVQlRWVUJia0R2bGhnUFk1LS1xblB0bFNadldDS2pzX2RkT01ib2UzWDJqMEpkR2R5MElZN1dIT3B4cDdnSXVuRS1iS3FFMWd0Ymx0czFEaHkzVHhjRVlEUVFkZDFuWU55MA?oc=5",
+      "external": true,
+      "featured": false
+    },
     {
       "source": "news",
       "tag": "news",
@@ -1316,7 +1342,7 @@ const CONTENT = {
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVdHczQyZ1ppV3I3MWdmUGU5ZXVrR2hDbERWOUZOSV9vM0VqYU5WbkVodVVxbFZBY3pDekdpVHA4Z0lMNXZWdEw3NDJfa2RDMFdqczhEUGF3S0xBUmZ4ZGs4ZWlIemhCbDluSXRiMzVGWjhOLWNsWHFDLWxNcDBZYzBZRGZRc3N4aC12blBUOElZcmNKWUVUbXRNQVUtU1lyNzRxd09wRGVST0VCXzcyYlNGejZVd1puVmxz?oc=5",
       "external": true,
-      "featured": true
+      "featured": false
     },
     {
       "source": "news",
@@ -1330,19 +1356,6 @@ const CONTENT = {
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlAwN0NhS00ybTVyUVRmbUotVzlfbEZ3Y0JOazk1MWY4QThtbXA0WVV0MHF2RjFXRGwydXVSbWNEeVdBdFBLX2x5dWVzdExiSzNoVzNZV0puS3FrMUtKX09qT3Vvc0NTRlRFQ25TWGhoQlpvTlRWQWIyaXBhYXNGcFNaOGhSN2lNMEluU2t6OGhfb0NZVVZUOGVfdDB4ZklRM0lTQmxmZ3JvMzY0SVlTajZsOVlZNW4yb3g1Q0piN3hMZTU4N1pqTFJNNnlMTlVVX0NmRDc1WFFTclpFeG1WOG5MaHJJdzF5dGJWV3FvbmdyUdIB9wFBVV95cUxPSjRmUFBNd3VOcE5zMXNSZERZRzBQeWVuZG1IbWVYaTNDYVJDSm5td2ZMbjhudllDU25YVGMxNGUyMGlubW80Mk1DMzBtUndhNERRZ0V2UGRBc3pvUGRyZkpfVG5Fa2phSk1iZFBZeWJURVBXWGR6RlhxVFA5ZDdTNGZremp0eE85TVVMRE14N3A5c2MwejZjREJUSXV3OEY4TnoxTWxhRkwzOVM5Nk93SWlFWWZ5dEJJb3pLUGtMLWFBdU5ZM2RkMERLb0VlRTBNZl9LTXNlV25HZnZ1Qm1QdFVKSjBtQ2tNbDZpMF9yM2taMFlQWHZj?oc=5",
       "external": true,
       "featured": true
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "ТСН",
-      "title": "Долар може побити новий рекорд: аналітик назвав курс на 2027 рік - ТСН",
-      "excerpt": "Згадка у виданні ТСН",
-      "date": "21 грудня 2026",
-      "dateTS": 1797857039.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmZhVkhUU2dDdnZrN0h1RmlBODF0VE9nTnQzV0FmSXJ1MV9vdTNpaUhGR2FNMmxYc3d0U19xUnIxbFZfd0dxcmctaWJraW0yVURRRzUyX0J3bkFTU0JGSW1Fb1dERUNWb0ZoTHF0SXNvbnZhZDgtMWVFRFZNYTVGZV9hYmdxY3pqcWFXNkxSWW5yTHFmcERYNHZMTDdOaGvSAaQBQVVfeXFMT2szeUt4RFVVLXVxV042Q2UxY0Y3bnlPUWwzS2ZrcUpkMTBvZ2JnN0ZqZGpkWlgtWXlzR3ZZM1RJNGtmd0dxRkNNT0JPYVZSQWdBVDg3QXh5ZXdRX1VBTHZaMHFPMHVvSnBIVDg1aXJ2MGVUQVFKN1E1WHRzdzlrYlBGZzE5U1luRmw4S2t3SjM3TlhVaFZjRm1USy1ocU5nRGFSS2U?oc=5",
-      "external": true,
-      "featured": false
     },
     {
       "source": "news",
@@ -1386,11 +1399,24 @@ const CONTENT = {
     {
       "source": "news",
       "tag": "news",
+      "tagLabel": "ТСН",
+      "title": "Долар може побити новий рекорд: аналітик назвав курс на 2027 рік - ТСН",
+      "excerpt": "Згадка у виданні ТСН",
+      "date": "21 грудня 2026",
+      "dateTS": 1797840000.0,
+      "readTime": "2 хв",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmZhVkhUU2dDdnZrN0h1RmlBODF0VE9nTnQzV0FmSXJ1MV9vdTNpaUhGR2FNMmxYc3d0U19xUnIxbFZfd0dxcmctaWJraW0yVURRRzUyX0J3bkFTU0JGSW1Fb1dERUNWb0ZoTHF0SXNvbnZhZDgtMWVFRFZNYTVGZV9hYmdxY3pqcWFXNkxSWW5yTHFmcERYNHZMTDdOaGvSAaQBQVVfeXFMT2szeUt4RFVVLXVxV042Q2UxY0Y3bnlPUWwzS2ZrcUpkMTBvZ2JnN0ZqZGpkWlgtWXlzR3ZZM1RJNGtmd0dxRkNNT0JPYVZSQWdBVDg3QXh5ZXdRX1VBTHZaMHFPMHVvSnBIVDg1aXJ2MGVUQVFKN1E1WHRzdzlrYlBGZzE5U1luRmw4S2t3SjM3TlhVaFZjRm1USy1ocU5nRGFSS2U?oc=5",
+      "external": true,
+      "featured": false
+    },
+    {
+      "source": "news",
+      "tag": "news",
       "tagLabel": "OBOZ.UA",
       "title": "Світові запаси нафти вичерпані. Криза наближується - OBOZ.UA",
       "excerpt": "Згадка у виданні OBOZ.UA",
       "date": "19 грудня 2026",
-      "dateTS": 1797692940.0,
+      "dateTS": 1797667200.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0hoZm5pMEpxd2g4MTJiZmZxYzI0OXFlcjgxQlBJNkN2djZPZTlOcFVHa3RiaWtqVWplaVQzNlZ2S1h3UDI0X3owb2IwWV9CMzhHSHNHMjU2YUFIQnlwM3g5cjg2UWhNLTZmOVhkRDhfeHNsWlRXNVgyQ3JPdWZSSEZPOG1rQ0JXOEwxOVZxa0t3RzM2SlNIUFM0X1UzOHpiNmtOQmhKYkFTQdIBrwFBVV95cUxPSHMxVE1Qd1RsMjFqMUE4M3VhZEpJNXlhVlVjQ1pFRi0yNGdMTFl0SWRscDVZWEQ2QWdQOFVPT2pPcmlidG52dWUwbkNoeTd6WF9yQk1BMmJRVzNSOVhydTlWdEdCYUU1TGRLWmI5WWFWeURtb1NWeTM4ZjcyRHdfS0VMSHFRclZPcEpBWFA5Uk5LMUVwS2tQS0NHSGs2QThONk8zTy1yNF9zRWY3V21J?oc=5",
       "external": true,
@@ -2576,32 +2602,6 @@ const CONTENT = {
       "dateTS": 1788804641.0,
       "readTime": "2 хв",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOU1BOTRsaTNNMWp3S0NUWXlaTFJSSXM4bFBfZUZDaUhscDBEbXVja24zSm9DSWU2elhaNlg2aDlLWWJZNllHbDl4U3JKT2cyM0wxdUlrRno2TmVZREdkNFFEMUY3ajdaN2NPTFl4SGR6MGFIQ3V3UjFkYmc2ek83Z2FjaUNZeWVyT0syQ3JsRGZjV3NUSFM1aHBCVFdrWE5pUUYzQ2E5TFNIWE1wbHZPelprMmhlQ2pBTURQUEtUQldpMmJXUGdlaA?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "focus.ua",
-      "title": "Долар готується до стрибка: курс може піднятися навіть вище за 45 грн (Оновлено) - focus.ua",
-      "excerpt": "Згадка у виданні focus.ua",
-      "date": "7 вересня 2026",
-      "dateTS": 1788764400.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmVSeW5yWGJjTWFncE0yc0hMWVVKeThkMWxoUlVxVXcxc3FURjFNWTVoLUQzOUJENG4wR19mT0JTSDB1UFE3NFFjR0tqZ2dMQzhsRGFWWGc2VjRMNXNqb2NJMXlram52azlWeDFtb2l4T1VxUjFmd3Q1UDNsZnFJU1BBdkFnQ21KdlMwVXdwbkVxYldNRzFfbmZuWlhSXzkxX3NqZEktNmo1OVhB0gGyAUFVX3lxTE51Y3YyVDRQbHVncVUxNExDS3hSQkk0cTZZRmFFQU9FZVlyWU5Uck96MVM2a05XSXdTR1dKbkw5czU5c0VzUnNWX2oyeHFWTHh5UDRZYnR5Y0pnTkhMNkNjb0dBMW55ZFNzVzZLZU1NZHd2V3Y2dERoYjBsbE0wNENiZVkxTWs0RDJIeHJ2THlkTXR1UkMxbjJIWmpDekxqRm5xZWJxcTYtYWtJVkNFNmU5R2c?oc=5",
-      "external": true,
-      "featured": false
-    },
-    {
-      "source": "news",
-      "tag": "news",
-      "tagLabel": "Західний інформаційний фронт",
-      "title": "Топ-10 найприбутковіших банків України за 7 місяців цього року - Західний інформаційний фронт",
-      "excerpt": "Згадка у виданні Західний інформаційний фронт",
-      "date": "7 вересня 2026",
-      "dateTS": 1788764400.0,
-      "readTime": "2 хв",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHNXQlZVQ3lFUVJPZ0VVUExqSnNPeVpmMGk2MC1Od1dxbFdlUWI1bl9Mck1lcnJwZlYwZE4zV0hjbF9hS2YtMlRudFVWd3JnZzJsQ1pGZlBRMDhySERLbTRJSVhMdUlOemFvT1FmX2ExT1J4N3h5UzBON1lIa0M5dkNCeGpZakswZmtQN1NvV2VLYkxoZDJlaVdBU2VyNUoyaEE?oc=5",
       "external": true,
       "featured": false
     }
